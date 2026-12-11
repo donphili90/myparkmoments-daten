@@ -1,0 +1,2998 @@
+{
+  "version": "2026-12-11-0718",
+  "parks": [
+    {
+      "id": "europapark",
+      "name": "Europa-Park",
+      "rides": [
+        {
+          "id": "europapark-ep-express",
+          "name": "EP-Express",
+          "area": "Deutschland",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/ep-express-station-alexanderplatz"
+        },
+        {
+          "id": "europapark-elfenfahrt",
+          "name": "Elfenfahrt",
+          "area": "Deutschland",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/elfenfahrt"
+        },
+        {
+          "id": "europapark-jim-knopf-reise-durch-lummerland",
+          "name": "Jim Knopf – Reise durch Lummerland",
+          "area": "Deutschland",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/jim-knopf-reise-durch-lummerland"
+        },
+        {
+          "id": "europapark-marionetten-bootsfahrt",
+          "name": "Marionetten-Bootsfahrt",
+          "area": "Deutschland",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/marionetten-bootsfahrt"
+        },
+        {
+          "id": "europapark-oldtimer-fahrt",
+          "name": "Oldtimer-Fahrt",
+          "area": "Deutschland",
+          "type": "selfDrive",
+          "rules": {
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/oldtimer-fahrt"
+        },
+        {
+          "id": "europapark-panoramabahn",
+          "name": "Panoramabahn",
+          "area": "Deutschland",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/panoramabahn-bahnhof-deutschland"
+        },
+        {
+          "id": "europapark-voletarium",
+          "name": "Voletarium",
+          "area": "Deutschland",
+          "type": "simulator",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/voletarium"
+        },
+        {
+          "id": "europapark-arena-of-football-be-part-of-it",
+          "name": "Arena of Football - Be Part of It!",
+          "area": "England",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/arena-football-be-part-it"
+        },
+        {
+          "id": "europapark-crazy-taxi",
+          "name": "Crazy Taxi",
+          "area": "England",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/crazy-taxi"
+        },
+        {
+          "id": "europapark-london-bus",
+          "name": "London Bus",
+          "area": "England",
+          "type": "spinner",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/london-bus"
+        },
+        {
+          "id": "europapark-queens-diamonds-laser-maze",
+          "name": "Queen’s Diamonds – Laser Maze",
+          "area": "England",
+          "type": "play",
+          "rules": {
+            "minAge": 10
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/queens-diamonds-laser-maze"
+        },
+        {
+          "id": "europapark-silverstone-piste",
+          "name": "Silverstone-Piste",
+          "area": "England",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/silverstone-piste"
+        },
+        {
+          "id": "europapark-the-british-carousel",
+          "name": "The British Carousel",
+          "area": "England",
+          "type": "spinner",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/british-carousel"
+        },
+        {
+          "id": "europapark-euro-tower",
+          "name": "Euro-Tower",
+          "area": "Frankreich",
+          "type": "scenic",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/euro-tower"
+        },
+        {
+          "id": "europapark-eurosat-coastiality",
+          "name": "Eurosat Coastiality",
+          "area": "Frankreich",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 130,
+            "maxHeightCm": 195,
+            "minAge": 12
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/eurosat-coastiality"
+        },
+        {
+          "id": "europapark-eurosat-cancan-coaster",
+          "name": "Eurosat – CanCan Coaster",
+          "area": "Frankreich",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "maxHeightCm": 195,
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/eurosat-cancan-coaster"
+        },
+        {
+          "id": "europapark-madame-freudenreich-curiosites",
+          "name": "Madame Freudenreich Curiosités",
+          "area": "Frankreich",
+          "type": "darkRide",
+          "rules": {
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/madame-freudenreich-curiosites"
+        },
+        {
+          "id": "europapark-abenteuer-atlantis",
+          "name": "Abenteuer Atlantis",
+          "area": "Griechenland",
+          "type": "darkRide",
+          "rules": {
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/abenteuer-atlantis"
+        },
+        {
+          "id": "europapark-fluch-der-kassandra",
+          "name": "Fluch der Kassandra",
+          "area": "Griechenland",
+          "type": "simulator",
+          "rules": {
+            "minHeightCm": 110,
+            "minAge": 5,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/fluch-der-kassandra"
+        },
+        {
+          "id": "europapark-pegasus-die-youngstar-achterbahn",
+          "name": "Pegasus - Die YoungStar Achterbahn",
+          "area": "Griechenland",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/pegasus-die-youngstar-achterbahn"
+        },
+        {
+          "id": "europapark-wasserachterbahn-poseidon",
+          "name": "Wasserachterbahn Poseidon",
+          "area": "Griechenland",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/wasserachterbahn-poseidon"
+        },
+        {
+          "id": "europapark-wichtelhausen",
+          "name": "Wichtelhausen",
+          "area": "Grimms Märchenwald",
+          "type": "scenic",
+          "rules": {
+            "maxHeightCm": 130,
+            "maxAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/wichtelhausen"
+        },
+        {
+          "id": "europapark-ballpool",
+          "name": "Ballpool",
+          "area": "Holland",
+          "type": "play",
+          "rules": {
+            "maxHeightCm": 120,
+            "minAge": 2
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/ballpool"
+        },
+        {
+          "id": "europapark-fliegender-hollaender",
+          "name": "Fliegender Holländer",
+          "area": "Holland",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/fliegender-hollaender"
+        },
+        {
+          "id": "europapark-koffiekopjes",
+          "name": "Koffiekopjes",
+          "area": "Holland",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/koffiekopjes"
+        },
+        {
+          "id": "europapark-mini-scooter",
+          "name": "Mini-Scooter",
+          "area": "Holland",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 90,
+            "maxHeightCm": 130,
+            "minAge": 3,
+            "maxAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/mini-scooter"
+        },
+        {
+          "id": "europapark-piraten-in-batavia",
+          "name": "Piraten in Batavia",
+          "area": "Holland",
+          "type": "darkRide",
+          "rules": {
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/piraten-batavia"
+        },
+        {
+          "id": "europapark-roter-baron",
+          "name": "Roter Baron",
+          "area": "Holland",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "maxHeightCm": 140,
+            "minAge": 3
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/roter-baron"
+        },
+        {
+          "id": "europapark-ba-a-a-express",
+          "name": "Ba-a-a Express",
+          "area": "Irland",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/ba-express"
+        },
+        {
+          "id": "europapark-dancing-dingie",
+          "name": "Dancing Dingie",
+          "area": "Irland",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/dancing-dingie"
+        },
+        {
+          "id": "europapark-limerick-castle",
+          "name": "Limerick Castle",
+          "area": "Irland",
+          "type": "play",
+          "rules": {
+            "minAge": 4,
+            "maxAge": 12
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/limerick-castle"
+        },
+        {
+          "id": "europapark-old-mac-donalds-tractor-fun",
+          "name": "Old Mac Donald's Tractor Fun",
+          "area": "Irland",
+          "type": "selfDrive",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/old-mac-donalds-tractor-fun"
+        },
+        {
+          "id": "europapark-pauls-playboat",
+          "name": "Paul's Playboat",
+          "area": "Irland",
+          "type": "play",
+          "rules": {
+            "maxAge": 12
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/pauls-playboat"
+        },
+        {
+          "id": "europapark-sheep-rock",
+          "name": "Sheep Rock",
+          "area": "Irland",
+          "type": "spinner",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/sheep-rock"
+        },
+        {
+          "id": "europapark-tower-tow",
+          "name": "Tower Tow",
+          "area": "Irland",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 95,
+            "minAge": 3,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/tower-tow"
+        },
+        {
+          "id": "europapark-monorail-bahn",
+          "name": "Monorail-Bahn",
+          "area": "Island",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/monorail-bahn-station-island"
+        },
+        {
+          "id": "europapark-wodan-timburcoaster",
+          "name": "WODAN - Timburcoaster",
+          "area": "Island",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/wodan-timburcoaster"
+        },
+        {
+          "id": "europapark-whale-adventures-northern-lights",
+          "name": "Whale Adventures - Northern Lights",
+          "area": "Island",
+          "type": "water",
+          "rules": {
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/whale-adventures-northern-lights"
+        },
+        {
+          "id": "europapark-yullbe-go-im-blue-fire-dome",
+          "name": "YULLBE GO im blue fire Dome",
+          "area": "Island",
+          "type": "simulator",
+          "rules": {
+            "minAge": 8
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/yullbe-go-im-blue-fire-dome"
+        },
+        {
+          "id": "europapark-blue-fire-megacoaster",
+          "name": "blue fire Megacoaster",
+          "area": "Island",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 130,
+            "minAge": 7
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/blue-fire-megacoaster"
+        },
+        {
+          "id": "europapark-castello-dei-medici",
+          "name": "Castello dei Medici",
+          "area": "Italien",
+          "type": "darkRide",
+          "rules": {
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/castello-dei-medici"
+        },
+        {
+          "id": "europapark-piccolo-mondo",
+          "name": "Piccolo Mondo",
+          "area": "Italien",
+          "type": "darkRide",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/piccolo-mondo"
+        },
+        {
+          "id": "europapark-volo-da-vinci",
+          "name": "Volo da Vinci",
+          "area": "Italien",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/volo-da-vinci"
+        },
+        {
+          "id": "europapark-voltron-nevera-powered-by-rimac",
+          "name": "Voltron Nevera powered by Rimac",
+          "area": "Kroatien",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 130,
+            "minAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/voltron-nevera-powered-rimac"
+        },
+        {
+          "id": "europapark-arthur",
+          "name": "ARTHUR",
+          "area": "Königreich der Minimoys",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/arthur"
+        },
+        {
+          "id": "europapark-muel-muels-karussell",
+          "name": "Mül-Müls Karussell",
+          "area": "Königreich der Minimoys",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "companionBelowHeightCm": 100,
+            "companionBelowAge": 4
+          },
+          "confidence": "unsicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/muel-muels-karussell"
+        },
+        {
+          "id": "europapark-poppy-towers",
+          "name": "Poppy Towers",
+          "area": "Königreich der Minimoys",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/poppy-towers"
+        },
+        {
+          "id": "europapark-spinning-dragons",
+          "name": "Spinning Dragons",
+          "area": "Königreich der Minimoys",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/spinning-dragons"
+        },
+        {
+          "id": "europapark-wurzelrutschen",
+          "name": "Wurzelrutschen",
+          "area": "Königreich der Minimoys",
+          "type": "play",
+          "rules": {
+            "maxHeightCm": 140,
+            "maxAge": 12
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/wurzelrutschen"
+        },
+        {
+          "id": "europapark-liechtensteiner-ballonfahrt",
+          "name": "Liechtensteiner Ballonfahrt",
+          "area": "Liechtenstein",
+          "type": "spinner",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/liechtensteiner-ballonfahrt"
+        },
+        {
+          "id": "europapark-grand-prix-edventure",
+          "name": "GRAND PRIX EDventure",
+          "area": "Luxemburg",
+          "type": "darkRide",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/grand-prix-edventure"
+        },
+        {
+          "id": "europapark-silver-star",
+          "name": "Silver Star",
+          "area": "Monaco",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 140,
+            "minAge": 11
+          },
+          "confidence": "unsicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/silver-star"
+        },
+        {
+          "id": "europapark-atlantica-supersplash",
+          "name": "Atlantica SuperSplash",
+          "area": "Portugal",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/atlantica-supersplash"
+        },
+        {
+          "id": "europapark-casa-da-aventura",
+          "name": "Casa da Aventura",
+          "area": "Portugal",
+          "type": "play",
+          "rules": {
+            "maxHeightCm": 139,
+            "minAge": 3,
+            "maxAge": 12
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "unsicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/casa-da-aventura"
+        },
+        {
+          "id": "europapark-riesenrad-bellevue",
+          "name": "Riesenrad \"Bellevue\"",
+          "area": "Portugal",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "unsicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/riesenrad-bellevue"
+        },
+        {
+          "id": "europapark-euro-mir",
+          "name": "Euro-Mir",
+          "area": "Russland",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 130,
+            "maxHeightCm": 195,
+            "minAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/euro-mir"
+        },
+        {
+          "id": "europapark-lada-autodrom",
+          "name": "Lada Autodrom",
+          "area": "Russland",
+          "type": "selfDrive",
+          "rules": {
+            "maxHeightCm": 135,
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/lada-autodrom"
+        },
+        {
+          "id": "europapark-schlittenfahrt-schneefloeckchen",
+          "name": "Schlittenfahrt Schneeflöckchen",
+          "area": "Russland",
+          "type": "darkRide",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/schlittenfahrt-schneefloeckchen"
+        },
+        {
+          "id": "europapark-jungfrau-gletscherflieger",
+          "name": "Jungfrau-Gletscherflieger",
+          "area": "Schweiz",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 10
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/jungfrau-gletscherflieger"
+        },
+        {
+          "id": "europapark-matterhorn-blitz",
+          "name": "Matterhorn-Blitz",
+          "area": "Schweiz",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/matterhorn-blitz"
+        },
+        {
+          "id": "europapark-schweizer-bobbahn",
+          "name": "Schweizer Bobbahn",
+          "area": "Schweiz",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/schweizer-bobbahn"
+        },
+        {
+          "id": "europapark-fjord-rafting",
+          "name": "Fjord-Rafting",
+          "area": "Skandinavien",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/fjord-rafting"
+        },
+        {
+          "id": "europapark-skitty-world-nordic",
+          "name": "Skitty World Nordic",
+          "area": "Skandinavien",
+          "type": "play",
+          "rules": {
+            "minAge": 6,
+            "maxAge": 12
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/skitty-world-nordic"
+        },
+        {
+          "id": "europapark-snorri-touren",
+          "name": "Snorri Touren",
+          "area": "Skandinavien",
+          "type": "darkRide",
+          "rules": {
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/snorri-touren"
+        },
+        {
+          "id": "europapark-vindjammer",
+          "name": "Vindjammer",
+          "area": "Skandinavien",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/vindjammer"
+        },
+        {
+          "id": "europapark-abenteuerspielplatz",
+          "name": "Abenteuerspielplatz",
+          "area": "Spanien",
+          "type": "play",
+          "rules": {
+            "maxHeightCm": 120
+          },
+          "confidence": "unsicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/abenteuerspielplatz"
+        },
+        {
+          "id": "europapark-feria-swing",
+          "name": "Feria Swing",
+          "area": "Spanien",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 10
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/feria-swing"
+        },
+        {
+          "id": "europapark-kolumbusjolle",
+          "name": "Kolumbusjolle",
+          "area": "Spanien",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/kolumbusjolle"
+        },
+        {
+          "id": "europapark-kinder-karussell-winterland",
+          "name": "Kinder-Karussell Winterland",
+          "area": "Winterland",
+          "type": "spinner",
+          "rules": {
+            "maxAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/kinder-karussell-winterland"
+        },
+        {
+          "id": "europapark-alpenexpress-enzian",
+          "name": "Alpenexpress \"Enzian\"",
+          "area": "Österreich",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "unsicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/alpenexpress-enzian"
+        },
+        {
+          "id": "europapark-alpenexpress-coastiality",
+          "name": "Alpenexpress Coastiality",
+          "area": "Österreich",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/alpenexpress-coastiality"
+        },
+        {
+          "id": "europapark-josefinas-kaiserliche-zauberreise",
+          "name": "Josefinas kaiserliche Zauberreise",
+          "area": "Österreich",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/josefinas-kaiserliche-zauberreise"
+        },
+        {
+          "id": "europapark-spielplatz-wuermchen-wiesn",
+          "name": "Spielplatz Würmchen Wies'n",
+          "area": "Österreich",
+          "type": "play",
+          "rules": {
+            "maxAge": 12
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/spielplatz-wuermchen-wiesn"
+        },
+        {
+          "id": "europapark-tiroler-wildwasserbahn",
+          "name": "Tiroler Wildwasserbahn",
+          "area": "Österreich",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/tiroler-wildwasserbahn"
+        },
+        {
+          "id": "europapark-wiener-wellenflieger-glueckspilz",
+          "name": "Wiener Wellenflieger – Glückspilz",
+          "area": "Österreich",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/wiener-wellenflieger-glueckspilz"
+        },
+        {
+          "id": "europapark-yomi-abenteuer-trail",
+          "name": "Yomi Abenteuer Trail",
+          "area": "Österreich",
+          "type": "play",
+          "rules": {
+            "minAge": 5
+          },
+          "confidence": "sicher",
+          "source": "https://www.europapark.de/de/freizeitpark/attraktionen/yomi-abenteuer-trail"
+        }
+      ],
+      "initials": "EP",
+      "color": "violet",
+      "location": "Rust"
+    },
+    {
+      "id": "legoland",
+      "name": "LEGOLAND Deutschland",
+      "rides": [
+        {
+          "id": "legoland-aussichtsturm",
+          "name": "Aussichtsturm",
+          "area": "IMAGINATION",
+          "type": "scenic",
+          "rules": {
+            "minHeightCm": 80,
+            "minAge": 1,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/aussichtsturm/"
+        },
+        {
+          "id": "legoland-duplo-express",
+          "name": "DUPLO® Express",
+          "area": "IMAGINATION",
+          "type": "scenic",
+          "rules": {
+            "minAge": 1,
+            "companionBelowHeightCm": 100,
+            "companionBelowAge": 6
+          },
+          "confidence": "unsicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/duplo-express/"
+        },
+        {
+          "id": "legoland-kids-power-tower",
+          "name": "Kids Power Tower",
+          "area": "IMAGINATION",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/kids-power-tower/"
+        },
+        {
+          "id": "legoland-lego-city-polizeistation",
+          "name": "LEGO® City Polizeistation",
+          "area": "IMAGINATION",
+          "type": "play",
+          "rules": {
+            "companionBelowHeightCm": 120
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/lego-city-polizeistation/"
+        },
+        {
+          "id": "legoland-tret-o-mobil",
+          "name": "Tret-o-Mobil",
+          "area": "IMAGINATION",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/tret-o-mobil/"
+        },
+        {
+          "id": "legoland-dschungel-x-pedition",
+          "name": "Dschungel X-pedition",
+          "area": "LAND DER ABENTEUER",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/dschungel-x-pedition/"
+        },
+        {
+          "id": "legoland-kanu-x-pedition",
+          "name": "Kanu X-pedition",
+          "area": "LAND DER ABENTEUER",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 80,
+            "maxHeightCm": 130,
+            "minAge": 1,
+            "companionBelowHeightCm": 90,
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/kanu-x-pedition/"
+        },
+        {
+          "id": "legoland-safari-tour",
+          "name": "Safari Tour",
+          "area": "LAND DER ABENTEUER",
+          "type": "scenic",
+          "rules": {
+            "minHeightCm": 80,
+            "minAge": 2,
+            "companionBelowHeightCm": 100,
+            "companionBelowAge": 6
+          },
+          "confidence": "unsicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/safari-tour/"
+        },
+        {
+          "id": "legoland-pyramiden-rallye",
+          "name": "Pyramiden Rallye",
+          "area": "LAND DER PHARAONEN",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowHeightCm": 110,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/pyramiden-rallye/"
+        },
+        {
+          "id": "legoland-tempel-x-pedition",
+          "name": "Tempel X-pedition",
+          "area": "LAND DER PHARAONEN",
+          "type": "darkRide",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 2,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/tempel-x-pedition/"
+        },
+        {
+          "id": "legoland-wuesten-x-kursion",
+          "name": "Wüsten X-kursion",
+          "area": "LAND DER PHARAONEN",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 95,
+            "maxHeightCm": 195,
+            "minAge": 3,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/wuesten-x-kursion/"
+        },
+        {
+          "id": "legoland-kaept-n-nicks-piratenschlacht",
+          "name": "Käpt'n Nicks Piratenschlacht",
+          "area": "LAND DER PIRATEN",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 80,
+            "minAge": 1,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/kaept-n-nicks-piratenschlacht/"
+        },
+        {
+          "id": "legoland-piratenschule",
+          "name": "Piratenschule",
+          "area": "LAND DER PIRATEN",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/piratenschule/"
+        },
+        {
+          "id": "legoland-drachenjagd",
+          "name": "Drachenjagd",
+          "area": "LAND DER RITTER",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/drachenjagd/"
+        },
+        {
+          "id": "legoland-feuerdrache",
+          "name": "Feuerdrache",
+          "area": "LAND DER RITTER",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 110,
+            "minAge": 6,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/feuerdrache/"
+        },
+        {
+          "id": "legoland-raupenritt",
+          "name": "Raupenritt",
+          "area": "LAND DER RITTER",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/raupenritt/"
+        },
+        {
+          "id": "legoland-ritterturnier",
+          "name": "Ritterturnier",
+          "area": "LAND DER RITTER",
+          "type": "scenic",
+          "rules": {
+            "minHeightCm": 90,
+            "maxHeightCm": 150,
+            "minAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/ritterturnier/"
+        },
+        {
+          "id": "legoland-flughafen",
+          "name": "Flughafen",
+          "area": "LEGO® CITY",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 80,
+            "minAge": 3,
+            "companionBelowHeightCm": 100,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/flughafen/"
+        },
+        {
+          "id": "legoland-flying-ninjago",
+          "name": "Flying NINJAGO®",
+          "area": "LEGO® CITY",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 125,
+            "maxHeightCm": 195,
+            "minAge": 7
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/flying-ninjago/"
+        },
+        {
+          "id": "legoland-hafen-rundfahrt",
+          "name": "Hafen Rundfahrt",
+          "area": "LEGO® CITY",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 80,
+            "minAge": 1,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/hafen-rundfahrt/"
+        },
+        {
+          "id": "legoland-express",
+          "name": "LEGOLAND® Express",
+          "area": "LEGO® CITY",
+          "type": "scenic",
+          "rules": {
+            "minAge": 1,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 8
+          },
+          "confidence": "unsicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/legoland-express/"
+        },
+        {
+          "id": "legoland-fahrschule-powered-by-hyundai",
+          "name": "LEGOLAND® Fahrschule powered by Hyundai",
+          "area": "LEGO® CITY",
+          "type": "selfDrive",
+          "rules": {
+            "minAge": 7,
+            "maxAge": 13
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/legoland-fahrschule-powered-by-hyundai/"
+        },
+        {
+          "id": "legoland-junior-fahrschule-powered-by-hyundai",
+          "name": "LEGOLAND® Junior Fahrschule powered by Hyundai",
+          "area": "LEGO® CITY",
+          "type": "selfDrive",
+          "rules": {
+            "minAge": 3,
+            "maxAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/legoland-junior-fahrschule-powered-by-hyundai/"
+        },
+        {
+          "id": "legoland-power-builder",
+          "name": "Power Builder",
+          "area": "LEGO® CITY",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "maxHeightCm": 195,
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 9
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/power-builder/"
+        },
+        {
+          "id": "legoland-fire-ice-tower",
+          "name": "Fire & Ice Tower",
+          "area": "LEGO® MYTHICA",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 3,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/fire-ice-tower/"
+        },
+        {
+          "id": "legoland-maximus-der-flug-des-waechters",
+          "name": "MAXIMUS - Der Flug des Wächters",
+          "area": "LEGO® MYTHICA",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "maxHeightCm": 200,
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/maximus-der-flug-des-waechters/"
+        },
+        {
+          "id": "legoland-lego-ninjago-the-ride",
+          "name": "LEGO® NINJAGO® The Ride",
+          "area": "LEGO® NINJAGO® WORLD",
+          "type": "darkRide",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/lego-ninjago-the-ride/"
+        },
+        {
+          "id": "legoland-lloyds-spinjitzu-spinner",
+          "name": "Lloyd’s Spinjitzu Spinner",
+          "area": "LEGO® NINJAGO® WORLD",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 110,
+            "maxHeightCm": 195,
+            "minAge": 5,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/lloyds-spinjitzu-spinner/"
+        },
+        {
+          "id": "legoland-das-grosse-lego-rennen",
+          "name": "Das Große LEGO® Rennen",
+          "area": "LEGO® X-TREME",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 110,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/das-grosse-lego-rennen/"
+        },
+        {
+          "id": "legoland-atlantis-by-sea-life",
+          "name": "LEGOLAND® ATLANTIS by SEA LIFE®",
+          "area": "LEGO® X-TREME",
+          "type": "play",
+          "rules": {
+            "companionBelowHeightCm": 120
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/legoland-atlantis-by-sea-life/"
+        },
+        {
+          "id": "legoland-techno-schleuder",
+          "name": "Techno Schleuder",
+          "area": "LEGO® X-TREME",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 110,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/techno-schleuder/"
+        },
+        {
+          "id": "legoland-wellenreiter",
+          "name": "Wellenreiter",
+          "area": "LEGO® X-TREME",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 6,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/wellenreiter/"
+        }
+      ],
+      "initials": "LL",
+      "color": "yellow",
+      "location": "Günzburg"
+    },
+    {
+      "id": "phantasialand",
+      "name": "Phantasialand",
+      "rides": [
+        {
+          "id": "phantasialand-bolles-flugschule",
+          "name": "Bolles Flugschule",
+          "area": "Berlin",
+          "type": "spinner",
+          "rules": {
+            "companionBelowHeightCm": 100
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-bolles-riesenrad",
+          "name": "Bolles Riesenrad",
+          "area": "Berlin",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 90
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-das-verrueckte-hotel-tartueff",
+          "name": "Das verrückte Hotel Tartüff",
+          "area": "Berlin",
+          "type": "play",
+          "rules": {
+            "minHeightCm": 100,
+            "companionBelowHeightCm": 120
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-die-3-mausketiere",
+          "name": "Die 3 Mausketiere",
+          "area": "Berlin",
+          "type": "simulator",
+          "rules": {
+            "minHeightCm": 90,
+            "companionBelowHeightCm": 120
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/die-3-mausketiere/"
+        },
+        {
+          "id": "phantasialand-fly",
+          "name": "F.L.Y.",
+          "area": "Berlin",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 130,
+            "maxHeightCm": 205,
+            "minAge": 8,
+            "companionBelowHeightCm": 140,
+            "companionBelowAge": 11
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/fly/"
+        },
+        {
+          "id": "phantasialand-maus-au-chocolat",
+          "name": "Maus au Chocolat",
+          "area": "Berlin",
+          "type": "darkRide",
+          "rules": {
+            "minHeightCm": 90,
+            "companionBelowHeightCm": 120
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-pferdekarussell",
+          "name": "Pferdekarussell",
+          "area": "Berlin",
+          "type": "spinner",
+          "rules": {
+            "companionBelowHeightCm": 110
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-wellenflug",
+          "name": "Wellenflug",
+          "area": "Berlin",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "companionBelowHeightCm": 120
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/wellenflug/"
+        },
+        {
+          "id": "phantasialand-feng-ju-palace",
+          "name": "Feng Ju Palace",
+          "area": "China Town",
+          "type": "spinner",
+          "rules": {
+            "companionBelowHeightCm": 120
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-geister-rikscha",
+          "name": "Geister Rikscha",
+          "area": "China Town",
+          "type": "darkRide",
+          "rules": {
+            "companionBelowHeightCm": 130
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/geister-rikscha/"
+        },
+        {
+          "id": "phantasialand-black-mamba",
+          "name": "Black Mamba",
+          "area": "Deep in Africa",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 140,
+            "maxHeightCm": 195,
+            "minAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/black-mamba/"
+        },
+        {
+          "id": "phantasialand-deep-in-africa-adventure-trail",
+          "name": "Deep in Africa – Adventure Trail",
+          "area": "Deep in Africa",
+          "type": "play",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 7
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/adventure-trail/"
+        },
+        {
+          "id": "phantasialand-bumper-klumpen",
+          "name": "Bumper Klumpen",
+          "area": "Fantasy",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 140
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/bumper-klumpen/"
+        },
+        {
+          "id": "phantasialand-crazy-bats-mit-vr",
+          "name": "Crazy Bats – mit VR-Brille",
+          "area": "Fantasy",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/crazy-bats/"
+        },
+        {
+          "id": "phantasialand-crazy-bats-ohne-vr",
+          "name": "Crazy Bats – ohne VR-Brille",
+          "area": "Fantasy",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 100,
+            "companionBelowHeightCm": 120
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/crazy-bats/"
+        },
+        {
+          "id": "phantasialand-der-lustige-papagei",
+          "name": "Der lustige Papagei",
+          "area": "Fantasy",
+          "type": "spinner",
+          "rules": {
+            "companionBelowHeightCm": 90
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-die-froehliche-bienchenjagd",
+          "name": "Die fröhliche Bienchenjagd",
+          "area": "Fantasy",
+          "type": "spinner",
+          "rules": {
+            "companionBelowHeightCm": 90
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-tittle-tattle-tree",
+          "name": "Tittle Tattle Tree",
+          "area": "Fantasy",
+          "type": "tower",
+          "rules": {
+            "companionBelowHeightCm": 110
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/tittle-tattle-tree/"
+        },
+        {
+          "id": "phantasialand-wavy-battle",
+          "name": "Wavy Battle",
+          "area": "Fantasy",
+          "type": "play",
+          "rules": {
+            "minHeightCm": 100,
+            "companionBelowHeightCm": 120
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/files/uploads/themenpark/documents/nutzungsbedingungen/nb-wassers-battle-zone-01.pdf"
+        },
+        {
+          "id": "phantasialand-winjas-fear",
+          "name": "Winja's Fear",
+          "area": "Fantasy",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "maxHeightCm": 200,
+            "minAge": 6,
+            "companionBelowHeightCm": 140,
+            "companionBelowAge": 11
+          },
+          "tags": [
+            "drehtStark",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/winjas-fear-force/"
+        },
+        {
+          "id": "phantasialand-winjas-force",
+          "name": "Winja's Force",
+          "area": "Fantasy",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "maxHeightCm": 200,
+            "minAge": 6,
+            "companionBelowHeightCm": 140,
+            "companionBelowAge": 11
+          },
+          "tags": [
+            "drehtStark",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/winjas-fear-force/"
+        },
+        {
+          "id": "phantasialand-winni-splash",
+          "name": "Winni Splash",
+          "area": "Fantasy",
+          "type": "play",
+          "rules": {
+            "companionBelowHeightCm": 100
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/winni-splash/"
+        },
+        {
+          "id": "phantasialand-wirtls-taubenturm",
+          "name": "Wirtl's Taubenturm",
+          "area": "Fantasy",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 100,
+            "companionBelowHeightCm": 120
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-wolkes-luftpost",
+          "name": "Wolke's Luftpost",
+          "area": "Fantasy",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "companionBelowHeightCm": 120
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-wupis-wabi-wipper",
+          "name": "Wupi's Wabi Wipper",
+          "area": "Fantasy",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 145
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-woezls-duck-washer",
+          "name": "Wözl's Duck Washer",
+          "area": "Fantasy",
+          "type": "spinner",
+          "rules": {
+            "companionBelowHeightCm": 100
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-wuermling-express",
+          "name": "Würmling Express",
+          "area": "Fantasy",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 120
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-chiapas-die-wasserbahn",
+          "name": "Chiapas – DIE Wasserbahn",
+          "area": "Mexico",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 120,
+            "companionBelowHeightCm": 130
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/chiapas-die-wasserbahn/"
+        },
+        {
+          "id": "phantasialand-colorado-adventure",
+          "name": "Colorado Adventure",
+          "area": "Mexico",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 100,
+            "companionBelowHeightCm": 120
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-talocan",
+          "name": "Talocan",
+          "area": "Mexico",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 140,
+            "maxHeightCm": 195,
+            "minAge": 10
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-tikal",
+          "name": "Tikal",
+          "area": "Mexico",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 100,
+            "companionBelowHeightCm": 120
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-mystery-castle",
+          "name": "Mystery Castle",
+          "area": "Mystery",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 130,
+            "maxHeightCm": 195,
+            "minAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-raik",
+          "name": "Raik",
+          "area": "Mystery",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 100,
+            "companionBelowHeightCm": 120
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        },
+        {
+          "id": "phantasialand-river-quest",
+          "name": "River Quest",
+          "area": "Mystery",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 140,
+            "minAge": 10
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "unsicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/river-quest/"
+        },
+        {
+          "id": "phantasialand-taron",
+          "name": "Taron",
+          "area": "Mystery",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 130,
+            "companionBelowHeightCm": 140
+          },
+          "confidence": "sicher",
+          "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/uebersicht-winter/"
+        }
+      ],
+      "initials": "Ph",
+      "color": "coral",
+      "location": "Brühl"
+    },
+    {
+      "id": "heidepark",
+      "name": "Heide Park",
+      "rides": [
+        {
+          "id": "heidepark-big-loop",
+          "name": "Big Loop",
+          "area": "Bucht der Piraten",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "maxHeightCm": 195,
+            "companionBelowAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-bounty",
+          "name": "Bounty",
+          "area": "Bucht der Piraten",
+          "type": "spinner",
+          "rules": {
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-flossfahrt",
+          "name": "Floßfahrt",
+          "area": "Bucht der Piraten",
+          "type": "scenic",
+          "rules": {
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-krake",
+          "name": "KRAKE",
+          "area": "Bucht der Piraten",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 140,
+            "maxHeightCm": 195,
+            "minAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-kaeptns-toern",
+          "name": "Käpt'ns Törn",
+          "area": "Bucht der Piraten",
+          "type": "scenic",
+          "rules": {
+            "companionBelowAge": 7
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-mission-meeresgrund",
+          "name": "Mission Meeresgrund",
+          "area": "Bucht der Piraten",
+          "type": "play",
+          "rules": {
+            "minAge": 6
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "unsicher",
+          "source": "https://www.heide-park.de/entdecken/attraktionen-shows-entertainment/mission-meeresgrund/"
+        },
+        {
+          "id": "heidepark-panoramabahn",
+          "name": "Panoramabahn",
+          "area": "Bucht der Piraten",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-topilaula-schlacht",
+          "name": "ToPiLauLa-Schlacht",
+          "area": "Bucht der Piraten",
+          "type": "water",
+          "rules": {
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-drachengrotte",
+          "name": "Drachengrotte",
+          "area": "Drachenzähmen - Die Insel",
+          "type": "darkRide",
+          "rules": {
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-grobians-wolkenspringer",
+          "name": "Grobians Wolkenspringer",
+          "area": "Drachenzähmen - Die Insel",
+          "type": "spinner",
+          "rules": {
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-hicks-himmelsstuermer",
+          "name": "Hicks Himmelsstürmer",
+          "area": "Drachenzähmen - Die Insel",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "maxHeightCm": 195,
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-raffnuss-taffnuss-wasserflieger",
+          "name": "Raffnuss & Taffnuss Wasserflieger",
+          "area": "Drachenzähmen - Die Insel",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 95,
+            "minAge": 3,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-heide-park-express",
+          "name": "Heide Park Express",
+          "area": "Eingangsbereich",
+          "type": "scenic",
+          "rules": {
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-nostalgiekarussell",
+          "name": "Nostalgiekarussell",
+          "area": "Eingangsbereich",
+          "type": "spinner",
+          "rules": {
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/entdecken/attraktionen-shows-entertainment/attraktionsuebersicht/nostalgiekarussell/"
+        },
+        {
+          "id": "heidepark-dampfkarussell",
+          "name": "Dampfkarussell",
+          "area": "Exploria",
+          "type": "spinner",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/entdecken/attraktionen-shows-entertainment/attraktionsuebersicht/dampfkarussell/"
+        },
+        {
+          "id": "heidepark-ghostbusters-5d",
+          "name": "Ghostbusters 5D",
+          "area": "Exploria",
+          "type": "darkRide",
+          "rules": {
+            "minHeightCm": 120,
+            "maxHeightCm": 195,
+            "minAge": 6
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-grottenblitz",
+          "name": "Grottenblitz",
+          "area": "Exploria",
+          "type": "coaster",
+          "rules": {
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-indy-blitz",
+          "name": "Indy-Blitz",
+          "area": "Exploria",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-monorail",
+          "name": "Monorail",
+          "area": "Exploria",
+          "type": "scenic",
+          "rules": {
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-mountain-rafting",
+          "name": "Mountain-Rafting",
+          "area": "Exploria",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 110,
+            "maxHeightCm": 195,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-western-riesenrad",
+          "name": "Western-Riesenrad",
+          "area": "Exploria",
+          "type": "scenic",
+          "rules": {
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-wildwasserbahn",
+          "name": "Wildwasserbahn",
+          "area": "Exploria",
+          "type": "water",
+          "rules": {
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-breakdance",
+          "name": "Breakdance",
+          "area": "Land der Vergessenen",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-colossos-kampf-der-giganten",
+          "name": "Colossos - Kampf der Giganten",
+          "area": "Land der Vergessenen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 140,
+            "maxHeightCm": 195,
+            "minAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/entdecken/attraktionen-shows-entertainment/attraktionsuebersicht/colossos-kampf-der-giganten/"
+        },
+        {
+          "id": "heidepark-desert-race",
+          "name": "Desert Race",
+          "area": "Land der Vergessenen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 140,
+            "maxHeightCm": 195,
+            "minAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-la-ola",
+          "name": "La Ola",
+          "area": "Land der Vergessenen",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-magic",
+          "name": "Magic",
+          "area": "Land der Vergessenen",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-wuestenflitzer",
+          "name": "Wüstenflitzer",
+          "area": "Land der Vergessenen",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 150,
+            "minAge": 4,
+            "maxAge": 9
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-opa-pigs-zugfahrt",
+          "name": "Opa Pigs Zugfahrt",
+          "area": "Peppa Pig Land",
+          "type": "scenic",
+          "rules": {
+            "maxHeightCm": 195,
+            "companionBelowHeightCm": 110,
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-peppas-ballonfahrt",
+          "name": "Peppas Ballonfahrt",
+          "area": "Peppa Pig Land",
+          "type": "spinner",
+          "rules": {
+            "maxHeightCm": 200,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-peppas-bootsfahrt",
+          "name": "Peppas Bootsfahrt",
+          "area": "Peppa Pig Land",
+          "type": "scenic",
+          "rules": {
+            "maxHeightCm": 195,
+            "companionBelowHeightCm": 110,
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-schorschs-dino-abenteuer",
+          "name": "Schorschs Dino-Abenteuer",
+          "area": "Peppa Pig Land",
+          "type": "scenic",
+          "rules": {
+            "minHeightCm": 86,
+            "maxHeightCm": 195,
+            "minAge": 2,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 5
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/entdecken/attraktionen-shows-entertainment/attraktionsuebersicht/schorschs-dino-abenteuer/"
+        },
+        {
+          "id": "heidepark-bobbahn",
+          "name": "Bobbahn",
+          "area": "Transsilvanien",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "maxHeightCm": 195,
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/entdecken/attraktionen-shows-entertainment/attraktionsuebersicht/bobbahn/"
+        },
+        {
+          "id": "heidepark-daemonen-gruft",
+          "name": "Dämonen Gruft",
+          "area": "Transsilvanien",
+          "type": "darkRide",
+          "rules": {
+            "minHeightCm": 130,
+            "maxHeightCm": 195,
+            "minAge": 8,
+            "companionBelowHeightCm": 160,
+            "companionBelowAge": 12
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-flug-der-daemonen",
+          "name": "Flug der Dämonen",
+          "area": "Transsilvanien",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 140,
+            "maxHeightCm": 195,
+            "minAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-scream",
+          "name": "Scream",
+          "area": "Transsilvanien",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 130,
+            "maxHeightCm": 195,
+            "minAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-screamie",
+          "name": "Screamie",
+          "area": "Transsilvanien",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 195,
+            "minAge": 3,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        },
+        {
+          "id": "heidepark-toxic-garden",
+          "name": "Toxic Garden",
+          "area": "Transsilvanien",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 130,
+            "maxHeightCm": 195,
+            "minAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.heide-park.de/planen/infos/sicherheit/"
+        }
+      ],
+      "initials": "HP",
+      "color": "teal",
+      "location": "Soltau"
+    },
+    {
+      "id": "moviepark",
+      "name": "Movie Park Germany",
+      "rides": [
+        {
+          "id": "moviepark-star-trek-operation-enterprise",
+          "name": "Star Trek™: Operation Enterprise",
+          "area": "Federation Plaza",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 130,
+            "minAge": 7
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/erlebnisse/attraktionen/star-trek-operation-enterprise"
+        },
+        {
+          "id": "moviepark-crazy-surfer",
+          "name": "Crazy Surfer",
+          "area": "Santa Monica Pier",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowHeightCm": 130
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/content/dam/mpg/uploads/website/Gr%C3%B6%C3%9Fenbestimmungen%202024%20DE.pdf"
+        },
+        {
+          "id": "moviepark-pier-side-carousel",
+          "name": "Pier Side Carousel",
+          "area": "Santa Monica Pier",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "maxHeightCm": 195,
+            "minAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        },
+        {
+          "id": "moviepark-rescue-112",
+          "name": "Rescue 112",
+          "area": "Santa Monica Pier",
+          "type": "spinner",
+          "rules": {
+            "minAge": 1,
+            "companionBelowHeightCm": 135
+          },
+          "confidence": "unsicher",
+          "source": "https://www.movieparkgermany.de/erlebnisse/attraktionen/rescue-112"
+        },
+        {
+          "id": "moviepark-santa-monica-wheel",
+          "name": "Santa Monica Wheel",
+          "area": "Santa Monica Pier",
+          "type": "scenic",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 6,
+            "companionBelowHeightCm": 130
+          },
+          "confidence": "unsicher",
+          "source": "https://www.movieparkgermany.de/content/dam/mpg/uploads/website/Gr%C3%B6%C3%9Fenbestimmungen%202024%20DE.pdf"
+        },
+        {
+          "id": "moviepark-stormy-cruise",
+          "name": "Stormy Cruise",
+          "area": "Santa Monica Pier",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 4,
+            "companionBelowHeightCm": 130
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "unsicher",
+          "source": "https://www.movieparkgermany.de/content/dam/mpg/uploads/website/Gr%C3%B6%C3%9Fenbestimmungen%202024%20DE.pdf"
+        },
+        {
+          "id": "moviepark-nyc-transformer",
+          "name": "NYC Transformer",
+          "area": "Streets of New York",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 140,
+            "maxHeightCm": 195,
+            "minAge": 10
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        },
+        {
+          "id": "moviepark-time-riders",
+          "name": "Time Riders",
+          "area": "Streets of New York",
+          "type": "simulator",
+          "rules": {
+            "minHeightCm": 110,
+            "minAge": 4
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/erlebnisse/attraktionen/time-riders"
+        },
+        {
+          "id": "moviepark-van-helsings-factory",
+          "name": "Van Helsing's Factory",
+          "area": "Streets of New York",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 12
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        },
+        {
+          "id": "moviepark-area-51-top-secret",
+          "name": "Area 51 - Top Secret",
+          "area": "The Hollywood Street Set",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 2,
+            "companionBelowHeightCm": 120
+          },
+          "tags": [
+            "nass",
+            "dunkel"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/erlebnisse/attraktionen/area-51-top-secret"
+        },
+        {
+          "id": "moviepark-journey-to-the-forbidden-chamber",
+          "name": "Journey to the Forbidden Chamber",
+          "area": "The Hollywood Street Set",
+          "type": "simulator",
+          "rules": {
+            "minHeightCm": 100,
+            "companionBelowHeightCm": 130
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/erlebnisse/attraktionen/journey-to-the-forbidden-chamber"
+        },
+        {
+          "id": "moviepark-excalibur-secrets-of-the-dark-forest",
+          "name": "Excalibur - Secrets of the Dark Forest",
+          "area": "The Hollywood Studio Set",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 110,
+            "minAge": 2,
+            "companionBelowHeightCm": 140
+          },
+          "tags": [
+            "nass",
+            "dunkel"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/content/dam/mpg/uploads/website/Gr%C3%B6%C3%9Fenbestimmungen%202024%20DE.pdf"
+        },
+        {
+          "id": "moviepark-movie-park-studio-tour",
+          "name": "Movie Park Studio Tour",
+          "area": "The Hollywood Studio Set",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 110,
+            "minAge": 5,
+            "companionBelowHeightCm": 130
+          },
+          "tags": [
+            "dunkel"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        },
+        {
+          "id": "moviepark-iron-claw",
+          "name": "Iron Claw",
+          "area": "The Old West",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 130,
+            "maxHeightCm": 195,
+            "companionBelowAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        },
+        {
+          "id": "moviepark-side-kick",
+          "name": "Side Kick",
+          "area": "The Old West",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 145,
+            "maxHeightCm": 195,
+            "minAge": 8,
+            "companionBelowAge": 10
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/content/dam/mpg/uploads/website/Gr%C3%B6%C3%9Fenbestimmungen%202024%20DE.pdf"
+        },
+        {
+          "id": "moviepark-the-bandit",
+          "name": "The Bandit",
+          "area": "The Old West",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        },
+        {
+          "id": "moviepark-the-high-fall",
+          "name": "The High Fall",
+          "area": "The Old West",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 145,
+            "maxHeightCm": 195,
+            "minAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/erlebnisse/attraktionen/the-high-fall"
+        },
+        {
+          "id": "moviepark-avatar-air-glider",
+          "name": "Avatar Air Glider",
+          "area": "nickelodeon LAND",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowHeightCm": 140
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        },
+        {
+          "id": "moviepark-backyardigans-mission-to-mars",
+          "name": "Backyardigans Mission to Mars",
+          "area": "nickelodeon LAND",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 4,
+            "companionBelowHeightCm": 135
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        },
+        {
+          "id": "moviepark-doras-big-river-adventure",
+          "name": "Dora's Big River Adventure",
+          "area": "nickelodeon LAND",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 2,
+            "companionBelowHeightCm": 120
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/erlebnisse/attraktionen/doras-big-river-adventure"
+        },
+        {
+          "id": "moviepark-ghost-chasers",
+          "name": "Ghost Chasers",
+          "area": "nickelodeon LAND",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "maxHeightCm": 195,
+            "minAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/erlebnisse/attraktionen/ghost-chasers"
+        },
+        {
+          "id": "moviepark-jimmy-neutrons-atomic-flyer",
+          "name": "Jimmy Neutron's Atomic Flyer",
+          "area": "nickelodeon LAND",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 95,
+            "maxHeightCm": 205,
+            "minAge": 4,
+            "companionBelowHeightCm": 130
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/erlebnisse/attraktionen/jimmy-neutrons-atomic-flyer"
+        },
+        {
+          "id": "moviepark-paw-patrol-adventure-tour",
+          "name": "PAW Patrol Adventure Tour",
+          "area": "nickelodeon LAND",
+          "type": "scenic",
+          "rules": {
+            "minAge": 2,
+            "companionBelowHeightCm": 90,
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/erlebnisse/attraktionen/paw-patrol-adventure"
+        },
+        {
+          "id": "moviepark-sea-swing",
+          "name": "Sea Swing",
+          "area": "nickelodeon LAND",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "maxHeightCm": 160
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        },
+        {
+          "id": "moviepark-skyes-high-flyer",
+          "name": "Skye's High Flyer",
+          "area": "nickelodeon LAND",
+          "type": "spinner",
+          "rules": {
+            "minAge": 2,
+            "companionBelowHeightCm": 135
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        },
+        {
+          "id": "moviepark-splat-o-sphere",
+          "name": "Splat-O-Sphere",
+          "area": "nickelodeon LAND",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        },
+        {
+          "id": "moviepark-spongebob-splash-bash",
+          "name": "SpongeBob Splash Bash",
+          "area": "nickelodeon LAND",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 90,
+            "companionBelowHeightCm": 120
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        },
+        {
+          "id": "moviepark-teenage-mutant-ninja-turtles-license-to-drive-junior-parcours",
+          "name": "Teenage Mutant Ninja Turtles: License to Drive – Junior-Parcours",
+          "area": "nickelodeon LAND",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 90,
+            "maxHeightCm": 120,
+            "minAge": 4,
+            "maxAge": 13
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/content/dam/mpg/uploads/website/Gr%C3%B6%C3%9Fenbestimmungen%202024%20DE.pdf"
+        },
+        {
+          "id": "moviepark-teenage-mutant-ninja-turtles-license-to-drive-trainings-parcours",
+          "name": "Teenage Mutant Ninja Turtles: License to Drive – Trainings-Parcours",
+          "area": "nickelodeon LAND",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 121,
+            "maxHeightCm": 150,
+            "minAge": 4,
+            "maxAge": 13
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/content/dam/mpg/uploads/website/Gr%C3%B6%C3%9Fenbestimmungen%202024%20DE.pdf"
+        },
+        {
+          "id": "moviepark-zumas-zoomers",
+          "name": "Zuma's Zoomers",
+          "area": "nickelodeon LAND",
+          "type": "spinner",
+          "rules": {
+            "minAge": 2,
+            "companionBelowHeightCm": 90,
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://www.movieparkgermany.de/besuch-planen/erlebnisse/attraktionen"
+        }
+      ],
+      "initials": "MP",
+      "color": "pink",
+      "location": "Bottrop"
+    }
+  ]
+}
