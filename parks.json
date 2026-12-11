@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-11-0754",
+  "version": "2026-12-11-0758",
   "parks": [
     {
       "id": "europapark",
@@ -7,7 +7,7 @@
       "rides": [
         {
           "id": "europapark-ep-express",
-          "name": "EP-Express TEST",
+          "name": "EP-Express",
           "area": "Deutschland",
           "type": "scenic",
           "rules": {
