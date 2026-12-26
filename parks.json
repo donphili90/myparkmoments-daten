@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-11-0758",
+  "version": "2026-12-26-1515",
   "parks": [
     {
       "id": "europapark",
@@ -646,10 +646,9 @@
           "type": "spinner",
           "rules": {
             "minHeightCm": 90,
-            "companionBelowHeightCm": 100,
-            "companionBelowAge": 4
+            "companionBelowHeightCm": 100
           },
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.europapark.de/de/freizeitpark/attraktionen/muel-muels-karussell"
         },
         {
@@ -734,7 +733,7 @@
             "minHeightCm": 140,
             "minAge": 11
           },
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.europapark.de/de/freizeitpark/attraktionen/silver-star"
         },
         {
@@ -760,14 +759,15 @@
           "area": "Portugal",
           "type": "play",
           "rules": {
-            "maxHeightCm": 139,
+            "maxHeightCm": 140,
             "minAge": 3,
-            "maxAge": 12
+            "maxAge": 12,
+            "companionBelowAge": 4
           },
           "tags": [
             "ueberdacht"
           ],
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.europapark.de/de/freizeitpark/attraktionen/casa-da-aventura"
         },
         {
@@ -779,7 +779,7 @@
             "companionBelowHeightCm": 130,
             "companionBelowAge": 8
           },
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.europapark.de/de/freizeitpark/attraktionen/riesenrad-bellevue"
         },
         {
@@ -935,7 +935,7 @@
           "rules": {
             "maxHeightCm": 120
           },
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.europapark.de/de/freizeitpark/attraktionen/abenteuerspielplatz"
         },
         {
@@ -994,7 +994,7 @@
             "companionBelowHeightCm": 130,
             "companionBelowAge": 8
           },
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.europapark.de/de/freizeitpark/attraktionen/alpenexpress-enzian"
         },
         {
@@ -1082,7 +1082,12 @@
       ],
       "initials": "EP",
       "color": "violet",
-      "location": "Rust"
+      "location": "Rust",
+      "street": "Europa-Park-Straße 2",
+      "postalCode": "77977",
+      "country": "DE",
+      "latitude": 48.269,
+      "longitude": 7.7211
     },
     {
       "id": "legoland",
@@ -1108,11 +1113,12 @@
           "area": "IMAGINATION",
           "type": "scenic",
           "rules": {
+            "minHeightCm": 80,
             "minAge": 1,
             "companionBelowHeightCm": 100,
             "companionBelowAge": 6
           },
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/duplo-express/"
         },
         {
@@ -1197,7 +1203,7 @@
             "companionBelowHeightCm": 100,
             "companionBelowAge": 6
           },
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/safari-tour/"
         },
         {
@@ -1380,11 +1386,12 @@
           "area": "LEGO® CITY",
           "type": "scenic",
           "rules": {
+            "minHeightCm": 80,
             "minAge": 1,
             "companionBelowHeightCm": 120,
             "companionBelowAge": 8
           },
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/legoland-express/"
         },
         {
@@ -1544,11 +1551,30 @@
           ],
           "confidence": "sicher",
           "source": "https://www.legoland.de/legoland-entdecken/der-park/fahrspass-attraktionen/wellenreiter/"
+        },
+        {
+          "id": "legoland-lego-studios",
+          "name": "LEGO® Studios (4D-Kino)",
+          "area": "LEGO® X-TREME",
+          "type": "simulator",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.legoland.de/en/explore-legoland/the-park/park-areas/lego-x-treme/"
         }
       ],
       "initials": "LL",
       "color": "yellow",
-      "location": "Günzburg"
+      "location": "Günzburg",
+      "street": "LEGOLAND Allee 1",
+      "postalCode": "89312",
+      "country": "DE",
+      "latitude": 48.4244,
+      "longitude": 10.2989
     },
     {
       "id": "phantasialand",
@@ -2015,7 +2041,7 @@
           "tags": [
             "nass"
           ],
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.phantasialand.de/de/themenpark/einzigartige-attraktionen/river-quest/"
         },
         {
@@ -2033,7 +2059,12 @@
       ],
       "initials": "Ph",
       "color": "coral",
-      "location": "Brühl"
+      "location": "Brühl",
+      "street": "Berggeiststraße 31-41",
+      "postalCode": "50321",
+      "country": "DE",
+      "latitude": 50.8,
+      "longitude": 6.8794
     },
     {
       "id": "heidepark",
@@ -2111,7 +2142,7 @@
             "dunkel",
             "ueberdacht"
           ],
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.heide-park.de/entdecken/attraktionen-shows-entertainment/mission-meeresgrund/"
         },
         {
@@ -2559,7 +2590,12 @@
       ],
       "initials": "HP",
       "color": "teal",
-      "location": "Soltau"
+      "location": "Soltau",
+      "street": "Heide Park 1",
+      "postalCode": "29614",
+      "country": "DE",
+      "latitude": 53.0244,
+      "longitude": 9.8789
     },
     {
       "id": "moviepark",
@@ -2624,11 +2660,10 @@
           "area": "Santa Monica Pier",
           "type": "scenic",
           "rules": {
-            "minHeightCm": 90,
-            "minAge": 6,
-            "companionBelowHeightCm": 130
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 6
           },
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.movieparkgermany.de/content/dam/mpg/uploads/website/Gr%C3%B6%C3%9Fenbestimmungen%202024%20DE.pdf"
         },
         {
@@ -2638,13 +2673,12 @@
           "type": "spinner",
           "rules": {
             "minHeightCm": 90,
-            "minAge": 4,
-            "companionBelowHeightCm": 130
+            "companionBelowAge": 4
           },
           "tags": [
             "drehtStark"
           ],
-          "confidence": "unsicher",
+          "confidence": "sicher",
           "source": "https://www.movieparkgermany.de/content/dam/mpg/uploads/website/Gr%C3%B6%C3%9Fenbestimmungen%202024%20DE.pdf"
         },
         {
@@ -2992,7 +3026,2853 @@
       ],
       "initials": "MP",
       "color": "pink",
-      "location": "Bottrop"
+      "location": "Bottrop",
+      "street": "Warner-Allee 1",
+      "postalCode": "46244",
+      "country": "DE",
+      "latitude": 51.62,
+      "longitude": 6.9725
+    },
+    {
+      "id": "tripsdrill",
+      "name": "Erlebnispark Tripsdrill",
+      "rides": [
+        {
+          "id": "tripsdrill-karacho",
+          "name": "Karacho",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 125,
+            "maxHeightCm": 195,
+            "minAge": 8,
+            "companionBelowAge": 11
+          },
+          "tags": [
+            "dunkel"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions/detail-page/karacho"
+        },
+        {
+          "id": "tripsdrill-hals-ueber-kopf",
+          "name": "Hals über Kopf",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-mammut",
+          "name": "Mammut",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-gsengte-sau",
+          "name": "G'sengte Sau",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions/detail-page/gsengte-sau"
+        },
+        {
+          "id": "tripsdrill-volldampf",
+          "name": "Volldampf",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 95,
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-rasender-tausendfuessler",
+          "name": "Rasender Tausendfüßler",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-badewannen-fahrt-zum-jungbrunnen",
+          "name": "Badewannen-Fahrt zum Jungbrunnen",
+          "area": "Wasserspaß",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-waschzuber-rafting",
+          "name": "Waschzuber Rafting",
+          "area": "Wasserspaß",
+          "type": "water",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-muehlbach-fahrt",
+          "name": "Mühlbach-Fahrt",
+          "area": "Wasserspaß",
+          "type": "water",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-spritztour-fuer-seefahrer",
+          "name": "Spritztour für Seefahrer",
+          "area": "Wasserspaß",
+          "type": "selfDrive",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-enten-wasserfahrt",
+          "name": "Enten-Wasserfahrt",
+          "area": "Wasserspaß",
+          "type": "water",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-hoehenflug",
+          "name": "Höhenflug",
+          "area": "Türme & Schaukeln",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 125,
+            "maxHeightCm": 195,
+            "minAge": 7
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-doppelter-donnerbalken",
+          "name": "Doppelter Donnerbalken",
+          "area": "Türme & Schaukeln",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-wilde-gautsche",
+          "name": "Wilde Gautsche",
+          "area": "Türme & Schaukeln",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-maibaum",
+          "name": "Maibaum",
+          "area": "Türme & Schaukeln",
+          "type": "tower",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-murmelturm",
+          "name": "Murmelturm",
+          "area": "Türme & Schaukeln",
+          "type": "tower",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 4
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-wirbelpilz",
+          "name": "Wirbelpilz",
+          "area": "Türme & Schaukeln",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions/detail-page/wirbelpilz"
+        },
+        {
+          "id": "tripsdrill-luftikus",
+          "name": "Luftikus",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowHeightCm": 110
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions/detail-page/luftikus"
+        },
+        {
+          "id": "tripsdrill-heisser-ofen",
+          "name": "Heißer Ofen",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 3,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-schlappen-tour",
+          "name": "Schlappen-Tour",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-gugelhupf-gaudi-tour",
+          "name": "Gugelhupf-Gaudi-Tour",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-kaffeetassen-fahrt",
+          "name": "Kaffeetassen-Fahrt",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "drehtStark",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-suppenschuesselfahrt",
+          "name": "Suppenschüsselfahrt",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-waeschekorb-rundflug",
+          "name": "Wäschekorb-Rundflug",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-weinkuebelfahrt",
+          "name": "Weinkübelfahrt",
+          "area": "Karussells",
+          "type": "scenic",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-hochzeitsreise-pferdekutsche",
+          "name": "Hochzeitsreise – Pferdekutsche",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-hochzeitsreise-oldtimerfahrt",
+          "name": "Hochzeitsreise – Oldtimerfahrt",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-wiegen-hochbahn",
+          "name": "Wiegen-Hochbahn",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-moggelesbahn",
+          "name": "Moggelesbahn",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "minAge": 4,
+            "maxAge": 8,
+            "companionBelowHeightCm": 100
+          },
+          "confidence": "unsicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions/detail-page/moggelesbahn"
+        },
+        {
+          "id": "tripsdrill-schmetterlingsflug",
+          "name": "Schmetterlingsflug",
+          "area": "Selber fahren & spielen",
+          "type": "selfDrive",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-seifenkisten-rennen",
+          "name": "Seifenkisten-Rennen",
+          "area": "Selber fahren & spielen",
+          "type": "selfDrive",
+          "rules": {
+            "minAge": 3
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-wackelraeder",
+          "name": "Wackelräder",
+          "area": "Selber fahren & spielen",
+          "type": "selfDrive",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-altweibermuehle",
+          "name": "Altweibermühle",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {
+            "minAge": 3
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-altmaennermuehle",
+          "name": "Altmännermühle",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-gaudi-viertel",
+          "name": "Gaudi-Viertel",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 4
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        },
+        {
+          "id": "tripsdrill-schubkarrenrennen",
+          "name": "Schubkarrenrennen",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "confidence": "sicher",
+          "source": "https://tripsdrill.de/en/theme-park/attractions"
+        }
+      ],
+      "initials": "TD",
+      "color": "night",
+      "location": "Cleebronn",
+      "street": "Erlebnispark-Tripsdrill-Straße 1",
+      "postalCode": "74389",
+      "country": "DE",
+      "latitude": 49.0353,
+      "longitude": 9.0525
+    },
+    {
+      "id": "bayernpark",
+      "name": "Bayern-Park",
+      "rides": [
+        {
+          "id": "bayernpark-firlefranz",
+          "name": "FirleFranz",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 90,
+            "maxHeightCm": 210,
+            "minAge": 3,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 9
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/firlefranz-familienachterbahn/"
+        },
+        {
+          "id": "bayernpark-freischuetz",
+          "name": "Freischütz",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 140,
+            "maxHeightCm": 210,
+            "minAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/freischuetz-1/"
+        },
+        {
+          "id": "bayernpark-raupenachterbahn",
+          "name": "Raupenachterbahn",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 210,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/raupenachterbahn/"
+        },
+        {
+          "id": "bayernpark-froschbahn",
+          "name": "Froschbahn",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 95,
+            "maxHeightCm": 210,
+            "minAge": 3,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/froschbahn/"
+        },
+        {
+          "id": "bayernpark-wildwasser-rafting",
+          "name": "Wildwasser-Rafting",
+          "area": "Wasserspaß",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 210,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/wildwasser-rafting/"
+        },
+        {
+          "id": "bayernpark-wildwasserbahn",
+          "name": "Wildwasserbahn",
+          "area": "Wasserspaß",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 210,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/wildwasserbahn/"
+        },
+        {
+          "id": "bayernpark-reifenrutsche-tube-racer",
+          "name": "Reifenrutsche Tube Racer",
+          "area": "Wasserspaß",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 210,
+            "minAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/reifenrutsche-tube-racer/"
+        },
+        {
+          "id": "bayernpark-rundbootfahrt-durch-schloss-und-grotte",
+          "name": "Rundbootfahrt durch Schloss und Grotte",
+          "area": "Wasserspaß",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/rundbootfahrt-durch-schloss-und-grotte/"
+        },
+        {
+          "id": "bayernpark-raddampfer",
+          "name": "Raddampfer",
+          "area": "Wasserspaß",
+          "type": "scenic",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/raddampfer/"
+        },
+        {
+          "id": "bayernpark-voltrum",
+          "name": "Voltrum",
+          "area": "Türme & Schaukeln",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 140,
+            "minAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/voltrum/"
+        },
+        {
+          "id": "bayernpark-thaolon",
+          "name": "Thaolon",
+          "area": "Türme & Schaukeln",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 95,
+            "maxHeightCm": 210,
+            "minAge": 3,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/thaolon/"
+        },
+        {
+          "id": "bayernpark-hehnahutschn",
+          "name": "HehnaHutschn",
+          "area": "Türme & Schaukeln",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "maxHeightCm": 210,
+            "minAge": 3,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/hehnahutschn/"
+        },
+        {
+          "id": "bayernpark-schaukelschiff",
+          "name": "Schaukelschiff",
+          "area": "Türme & Schaukeln",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 95,
+            "maxHeightCm": 210,
+            "minAge": 3,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/schaukelschiff/"
+        },
+        {
+          "id": "bayernpark-froschpendel",
+          "name": "Froschpendel",
+          "area": "Türme & Schaukeln",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 210,
+            "minAge": 4,
+            "companionBelowHeightCm": 140,
+            "companionBelowAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/froschpendel/"
+        },
+        {
+          "id": "bayernpark-duell-der-adler",
+          "name": "Duell der Adler",
+          "area": "Türme & Schaukeln",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 125,
+            "maxHeightCm": 210,
+            "minAge": 7
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/duell-der-adler/"
+        },
+        {
+          "id": "bayernpark-koenigsflug",
+          "name": "Königsflug",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 210,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 7
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/koenigsflug/"
+        },
+        {
+          "id": "bayernpark-wurm-im-apfel",
+          "name": "Wurm im Apfel",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "maxHeightCm": 210,
+            "minAge": 2,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/wurm-im-apfel/"
+        },
+        {
+          "id": "bayernpark-schmetterlingstanz",
+          "name": "Schmetterlingstanz",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 210,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/schmetterlingstanz/"
+        },
+        {
+          "id": "bayernpark-steinwirbel",
+          "name": "Steinwirbel",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 210,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/steinwirbel/"
+        },
+        {
+          "id": "bayernpark-drachenbahn",
+          "name": "Drachenbahn",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 210,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "drehtStark",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/drachenbahn/"
+        },
+        {
+          "id": "bayernpark-schwanenkarussell",
+          "name": "Schwanenkarussell",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/schwanenkarussell/"
+        },
+        {
+          "id": "bayernpark-pferdereitbahn",
+          "name": "Pferdereitbahn",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "minHeightCm": 80,
+            "maxHeightCm": 210,
+            "minAge": 2,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/pferdereitbahn/"
+        },
+        {
+          "id": "bayernpark-eselreitbahn",
+          "name": "Eselreitbahn",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "minHeightCm": 80,
+            "maxHeightCm": 210,
+            "minAge": 2,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/eselreitbahn/"
+        },
+        {
+          "id": "bayernpark-schweinchenbahn",
+          "name": "Schweinchenbahn",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "maxHeightCm": 130,
+            "minAge": 1,
+            "maxAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/schweinchenbahn/"
+        },
+        {
+          "id": "bayernpark-schildkroetenbahn",
+          "name": "Schildkrötenbahn",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "maxHeightCm": 130,
+            "minAge": 1,
+            "maxAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/schildkroetenbahn/"
+        },
+        {
+          "id": "bayernpark-zwergerlbahn",
+          "name": "Zwergerlbahn",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "minHeightCm": 90,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/zwergerlbahn/"
+        },
+        {
+          "id": "bayernpark-hoftierrennen",
+          "name": "Hoftierrennen",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "minAge": 1,
+            "companionBelowHeightCm": 110,
+            "companionBelowAge": 5
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/fileadmin/user_upload/Dateien/Planung/Behinderung/leitfaden-behinderung_2025_online.pdf"
+        },
+        {
+          "id": "bayernpark-bulldogfahrt",
+          "name": "Bulldogfahrt",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "minAge": 1,
+            "companionBelowHeightCm": 110,
+            "companionBelowAge": 5
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/bulldogfahrt/"
+        },
+        {
+          "id": "bayernpark-schieneneisenbahn",
+          "name": "Schieneneisenbahn",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/schieneneisenbahn/"
+        },
+        {
+          "id": "bayernpark-parkrundfahrt",
+          "name": "Parkrundfahrt",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/parkrundfahrt/"
+        },
+        {
+          "id": "bayernpark-stadlgaudi-4d",
+          "name": "Stadlgaudi 4D",
+          "area": "Gemütliche Fahrten",
+          "type": "darkRide",
+          "rules": {
+            "minHeightCm": 80,
+            "maxHeightCm": 210,
+            "minAge": 2,
+            "companionBelowHeightCm": 110,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "unsicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/stadlgaudi-4d/"
+        },
+        {
+          "id": "bayernpark-twinbob-rodelbahn",
+          "name": "Twinbob-Rodelbahn",
+          "area": "Selber fahren & spielen",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 210,
+            "minAge": 3,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/twinbob-rodelbahn/"
+        },
+        {
+          "id": "bayernpark-elektromotorraeder",
+          "name": "Elektromotorräder",
+          "area": "Selber fahren & spielen",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 160,
+            "minAge": 4,
+            "maxAge": 12
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/elektromotorraeder/"
+        },
+        {
+          "id": "bayernpark-baumstammrennen",
+          "name": "Baumstammrennen",
+          "area": "Selber fahren & spielen",
+          "type": "selfDrive",
+          "rules": {
+            "minAge": 1,
+            "maxAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/baumstammrennen/"
+        },
+        {
+          "id": "bayernpark-spielplatz-minimondo",
+          "name": "Spielplatz Minimondo",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {
+            "maxHeightCm": 120,
+            "minAge": 1,
+            "maxAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/spielplatz-minimondo/"
+        },
+        {
+          "id": "bayernpark-abenteuerspielplatz",
+          "name": "Abenteuerspielplatz",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {
+            "maxHeightCm": 160,
+            "minAge": 1,
+            "maxAge": 12
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/abenteuerspielplatz/"
+        },
+        {
+          "id": "bayernpark-rutschenturm",
+          "name": "Rutschenturm",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {
+            "minAge": 4,
+            "maxAge": 12
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/rutschenturm/"
+        },
+        {
+          "id": "bayernpark-spielplatz-raeuberwald",
+          "name": "Spielplatz Räuberwald",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {
+            "maxHeightCm": 160,
+            "minAge": 3,
+            "maxAge": 12
+          },
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/spielplatz-raeuberwald/"
+        },
+        {
+          "id": "bayernpark-star-shuttle",
+          "name": "Star-Shuttle",
+          "area": "Burg Fellbach (Indoor)",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 230,
+            "minAge": 4,
+            "companionBelowHeightCm": 125,
+            "companionBelowAge": 7
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/star-shuttle-indoorhalle-burg-fellbach/"
+        },
+        {
+          "id": "bayernpark-kometschaukel",
+          "name": "Kometschaukel",
+          "area": "Burg Fellbach (Indoor)",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 230,
+            "minAge": 4,
+            "companionBelowHeightCm": 125,
+            "companionBelowAge": 7
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/komet-indoorhalle-burg-fellbach/"
+        },
+        {
+          "id": "bayernpark-luna-loop",
+          "name": "Luna Loop",
+          "area": "Burg Fellbach (Indoor)",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "maxHeightCm": 210,
+            "minAge": 7,
+            "companionBelowHeightCm": 130
+          },
+          "tags": [
+            "drehtStark",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/luna-loop-indoorhalle-burg-fellbach/"
+        },
+        {
+          "id": "bayernpark-kletterwand",
+          "name": "Kletterwand",
+          "area": "Burg Fellbach (Indoor)",
+          "type": "play",
+          "rules": {
+            "minHeightCm": 140,
+            "maxHeightCm": 210,
+            "minAge": 8
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/kletterwand-indoorhalle-burg-fellbach/"
+        },
+        {
+          "id": "bayernpark-burggefecht",
+          "name": "Burggefecht",
+          "area": "Burg Fellbach (Indoor)",
+          "type": "play",
+          "rules": {
+            "minHeightCm": 100,
+            "maxHeightCm": 210
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/burggefecht-indoorhalle-burg-fellbach/"
+        },
+        {
+          "id": "bayernpark-kleinkinderbereich",
+          "name": "Kleinkinderbereich",
+          "area": "Burg Fellbach (Indoor)",
+          "type": "play",
+          "rules": {
+            "maxHeightCm": 120,
+            "minAge": 1,
+            "maxAge": 5
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.bayern-park.com/de/attraktionen/details/kleinkinderbereich-indoorhalle-burg-fellbach/"
+        }
+      ],
+      "initials": "BP",
+      "color": "coral",
+      "location": "Reisbach",
+      "street": "Fellbach 1",
+      "postalCode": "94419",
+      "country": "DE",
+      "latitude": 48.5272,
+      "longitude": 12.6368
+    },
+    {
+      "id": "skylinepark",
+      "name": "Allgäu Skyline Park",
+      "rides": [
+        {
+          "id": "skylinepark-sky-wheel",
+          "name": "Sky Wheel",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 150,
+            "maxHeightCm": 200,
+            "minAge": 12
+          },
+          "confidence": "unsicher",
+          "source": "https://www.skylinepark.de/attraktionen/sky-wheel/"
+        },
+        {
+          "id": "skylinepark-sky-rider",
+          "name": "Sky Rider",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowHeightCm": 140,
+            "companionBelowAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/sky-rider/"
+        },
+        {
+          "id": "skylinepark-berg-tal-hetz",
+          "name": "Berg & Tal Hetz",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowHeightCm": 130
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/berg-tal-hetz/"
+        },
+        {
+          "id": "skylinepark-flotter-otto",
+          "name": "Flotter Otto",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 2,
+            "companionBelowHeightCm": 120
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/flotter-otto/"
+        },
+        {
+          "id": "skylinepark-kids-spin",
+          "name": "Kids Spin",
+          "area": "Achterbahnen",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 105,
+            "minAge": 4,
+            "companionBelowHeightCm": 120
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/kids-spin/"
+        },
+        {
+          "id": "skylinepark-sky-rafting",
+          "name": "Sky Rafting",
+          "area": "Wasserspaß",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 105,
+            "minAge": 4,
+            "companionBelowHeightCm": 140,
+            "companionBelowAge": 10
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/sky-rafting/"
+        },
+        {
+          "id": "skylinepark-wildwasserbahn",
+          "name": "Wildwasserbahn",
+          "area": "Wasserspaß",
+          "type": "water",
+          "rules": {
+            "companionBelowAge": 10
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "unsicher",
+          "source": "https://www.skylinepark.de/attraktionen/wildwasserbahn/"
+        },
+        {
+          "id": "skylinepark-water-splash",
+          "name": "Water Splash",
+          "area": "Wasserspaß",
+          "type": "water",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/water-splash/"
+        },
+        {
+          "id": "skylinepark-spassbad-wasserrutschen",
+          "name": "Spaßbad – Wasserrutschen",
+          "area": "Wasserspaß",
+          "type": "water",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/spassbad/"
+        },
+        {
+          "id": "skylinepark-allgaeuflieger",
+          "name": "Allgäuflieger",
+          "area": "Türme & Action",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "confidence": "unsicher",
+          "source": "https://www.skylinepark.de/attraktionen/allgaeuflieger/"
+        },
+        {
+          "id": "skylinepark-high-fly",
+          "name": "High Fly",
+          "area": "Türme & Action",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 140,
+            "maxHeightCm": 190,
+            "minAge": 10
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "unsicher",
+          "source": "https://www.skylinepark.de/attraktionen/high-fly/"
+        },
+        {
+          "id": "skylinepark-sky-circle",
+          "name": "Sky Circle",
+          "area": "Türme & Action",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 160,
+            "maxHeightCm": 195,
+            "minAge": 14
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "unsicher",
+          "source": "https://www.skylinepark.de/attraktionen/sky-circle/"
+        },
+        {
+          "id": "skylinepark-sky-shot",
+          "name": "Sky Shot",
+          "area": "Türme & Action",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 160,
+            "minAge": 14
+          },
+          "confidence": "unsicher",
+          "source": "https://www.skylinepark.de/attraktionen/sky-shot/"
+        },
+        {
+          "id": "skylinepark-zero-gravity",
+          "name": "Zero Gravity",
+          "area": "Türme & Action",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 150,
+            "minAge": 14
+          },
+          "tags": [
+            "drehtStark",
+            "ueberdacht"
+          ],
+          "confidence": "unsicher",
+          "source": "https://www.skylinepark.de/attraktionen/zero-gravity/"
+        },
+        {
+          "id": "skylinepark-alte-liebe-schiffschaukel",
+          "name": "Alte Liebe – Schiffschaukel",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 105,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/alte-liebe-die-schiffschaukel/"
+        },
+        {
+          "id": "skylinepark-lufti-kuss",
+          "name": "Lufti-Kuss",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/lufti-kuss/"
+        },
+        {
+          "id": "skylinepark-sky-twister",
+          "name": "Sky Twister",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 105,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/sky-twister/"
+        },
+        {
+          "id": "skylinepark-wellenflieger",
+          "name": "Wellenflieger",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/wellenflieger/"
+        },
+        {
+          "id": "skylinepark-riesenrad",
+          "name": "Riesenrad",
+          "area": "Karussells",
+          "type": "scenic",
+          "rules": {
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/riesenrad/"
+        },
+        {
+          "id": "skylinepark-dampfkarussell",
+          "name": "Dampfkarussell",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/dampfkarussell/"
+        },
+        {
+          "id": "skylinepark-komet",
+          "name": "Komet",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/wp-content/uploads/2026/08/Allgaeu-Skyline-Park-Parkplan-August-2026-1.pdf"
+        },
+        {
+          "id": "skylinepark-kettenflieger",
+          "name": "Kettenflieger",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "maxAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/wp-content/uploads/2026/08/Allgaeu-Skyline-Park-Parkplan-August-2026-1.pdf"
+        },
+        {
+          "id": "skylinepark-kinderkarussell",
+          "name": "Kinderkarussell",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/kinderkarussell/"
+        },
+        {
+          "id": "skylinepark-flug-der-karibik",
+          "name": "Flug der Karibik",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 3,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/flug-der-karibik/"
+        },
+        {
+          "id": "skylinepark-funny-cars",
+          "name": "Funny Cars",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/funny-cars/"
+        },
+        {
+          "id": "skylinepark-kids-cars",
+          "name": "Kids Cars",
+          "area": "Karussells",
+          "type": "spinner",
+          "rules": {
+            "companionBelowHeightCm": 105,
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/kids-cars/"
+        },
+        {
+          "id": "skylinepark-geisterbahn",
+          "name": "Geisterbahn",
+          "area": "Gemütliche Fahrten",
+          "type": "darkRide",
+          "rules": {
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/geisterbahn/"
+        },
+        {
+          "id": "skylinepark-baustellenfahrt",
+          "name": "Baustellenfahrt",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/baustellenfahrt/"
+        },
+        {
+          "id": "skylinepark-parkbaehnchen",
+          "name": "Parkbähnchen",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/parkbaehnchen/"
+        },
+        {
+          "id": "skylinepark-kindereisenbahn",
+          "name": "Kindereisenbahn",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/kindereisenbahn/"
+        },
+        {
+          "id": "skylinepark-pony-trip",
+          "name": "Pony Trip",
+          "area": "Gemütliche Fahrten",
+          "type": "scenic",
+          "rules": {
+            "minHeightCm": 105,
+            "minAge": 4,
+            "companionBelowHeightCm": 130,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/pony-trip/"
+        },
+        {
+          "id": "skylinepark-autoscooter",
+          "name": "Autoscooter",
+          "area": "Selber fahren & spielen",
+          "type": "selfDrive",
+          "rules": {
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/autoscooter/"
+        },
+        {
+          "id": "skylinepark-formel-1",
+          "name": "Formel 1",
+          "area": "Selber fahren & spielen",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 3,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/formel-1/"
+        },
+        {
+          "id": "skylinepark-kids-farm",
+          "name": "Kids Farm",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/kids-farm/"
+        },
+        {
+          "id": "skylinepark-riesenrutsche",
+          "name": "Riesenrutsche",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/riesenrutsche/"
+        },
+        {
+          "id": "skylinepark-tarzanseile",
+          "name": "Tarzanseile",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/wp-content/uploads/2026/08/Allgaeu-Skyline-Park-Parkplan-August-2026-1.pdf"
+        },
+        {
+          "id": "skylinepark-trampolin",
+          "name": "Trampolin",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {
+            "maxAge": 12
+          },
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/trampolin/"
+        },
+        {
+          "id": "skylinepark-pumpkreisel",
+          "name": "Pumpkreisel",
+          "area": "Selber fahren & spielen",
+          "type": "play",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "confidence": "sicher",
+          "source": "https://www.skylinepark.de/attraktionen/pumpkreisel/"
+        }
+      ],
+      "initials": "SP",
+      "color": "teal",
+      "location": "Rammingen",
+      "street": "Skyline-Park-Straße 1",
+      "postalCode": "86871",
+      "country": "DE",
+      "latitude": 48.0431,
+      "longitude": 10.5917
+    },
+    {
+      "id": "spieleland",
+      "name": "Ravensburger Spieleland",
+      "rides": [
+        {
+          "id": "spieleland-john-deere-agrar-erlebniswelt",
+          "name": "John Deere Agrar-Erlebniswelt",
+          "area": "Grüne Oase",
+          "type": "selfDrive",
+          "rules": {
+            "minAge": 2
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/gruene-oase"
+        },
+        {
+          "id": "spieleland-traktorfahrt",
+          "name": "Traktorfahrt",
+          "area": "Grüne Oase",
+          "type": "scenic",
+          "rules": {
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/gruene-oase"
+        },
+        {
+          "id": "spieleland-ponyreitbahn",
+          "name": "Ponyreitbahn",
+          "area": "Grüne Oase",
+          "type": "scenic",
+          "rules": {
+            "minAge": 2,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/gruene-oase"
+        },
+        {
+          "id": "spieleland-brio-express",
+          "name": "BRIO Express",
+          "area": "Grüne Oase",
+          "type": "scenic",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/gruene-oase"
+        },
+        {
+          "id": "spieleland-tierkarussell",
+          "name": "Tierkarussell",
+          "area": "Grüne Oase",
+          "type": "spinner",
+          "rules": {
+            "companionBelowAge": 3
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/gruene-oase"
+        },
+        {
+          "id": "spieleland-wilder-huehnerstall",
+          "name": "Wilder Hühnerstall",
+          "area": "Grüne Oase",
+          "type": "play",
+          "rules": {
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/gruene-oase"
+        },
+        {
+          "id": "spieleland-huepfwiese",
+          "name": "Hüpfwiese",
+          "area": "Grüne Oase",
+          "type": "play",
+          "rules": {
+            "minAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/gruene-oase"
+        },
+        {
+          "id": "spieleland-mini-huepfwiese",
+          "name": "Mini-Hüpfwiese",
+          "area": "Grüne Oase",
+          "type": "play",
+          "rules": {
+            "minAge": 2,
+            "maxAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/gruene-oase"
+        },
+        {
+          "id": "spieleland-brio-wellenreiter",
+          "name": "BRIO Wellenreiter",
+          "area": "BRIO World",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 105,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 7
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/brio-world"
+        },
+        {
+          "id": "spieleland-brio-baustelle",
+          "name": "BRIO Baustelle",
+          "area": "BRIO World",
+          "type": "play",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/brio-world"
+        },
+        {
+          "id": "spieleland-brio-spielzug",
+          "name": "BRIO Spielzug",
+          "area": "BRIO World",
+          "type": "play",
+          "rules": {
+            "companionBelowAge": 3
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/brio-world"
+        },
+        {
+          "id": "spieleland-brio-wasserpolizei",
+          "name": "BRIO Wasserpolizei",
+          "area": "BRIO World",
+          "type": "water",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/brio-world"
+        },
+        {
+          "id": "spieleland-brio-metro",
+          "name": "BRIO Metro",
+          "area": "BRIO World",
+          "type": "coaster",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel"
+          ],
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/brio-world"
+        },
+        {
+          "id": "spieleland-world-of-memory",
+          "name": "World of memory",
+          "area": "Kunterbunte Spielewelt",
+          "type": "darkRide",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/kunterbunte-spielewelt"
+        },
+        {
+          "id": "spieleland-das-nilpferd-in-der-wasserbahn",
+          "name": "Das Nilpferd in der Wasserbahn",
+          "area": "Kunterbunte Spielewelt",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 110,
+            "minAge": 6,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "unsicher",
+          "source": "https://spieleland.de/attraktionen/kunterbunte-spielewelt"
+        },
+        {
+          "id": "spieleland-quietsch-entenrennen",
+          "name": "Quietsch-Entenrennen",
+          "area": "Kunterbunte Spielewelt",
+          "type": "water",
+          "rules": {
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/kunterbunte-spielewelt"
+        },
+        {
+          "id": "spieleland-feuerwehrspiel",
+          "name": "Feuerwehrspiel",
+          "area": "Kunterbunte Spielewelt",
+          "type": "play",
+          "rules": {
+            "minAge": 2,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/kunterbunte-spielewelt"
+        },
+        {
+          "id": "spieleland-tempo-kleine-schnecke",
+          "name": "Tempo kleine Schnecke",
+          "area": "Kunterbunte Spielewelt",
+          "type": "selfDrive",
+          "rules": {
+            "minAge": 4,
+            "maxAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/kunterbunte-spielewelt"
+        },
+        {
+          "id": "spieleland-scotland-yard",
+          "name": "Scotland Yard",
+          "area": "Entdeckerland",
+          "type": "scenic",
+          "rules": {
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/entdeckerland"
+        },
+        {
+          "id": "spieleland-detectives-crossing",
+          "name": "Detectives Crossing",
+          "area": "Entdeckerland",
+          "type": "play",
+          "rules": {
+            "companionBelowAge": 3
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/entdeckerland"
+        },
+        {
+          "id": "spieleland-activity-world",
+          "name": "Activity World",
+          "area": "Entdeckerland",
+          "type": "play",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/entdeckerland"
+        },
+        {
+          "id": "spieleland-gravitrax-kugelbahn-spinner-blau",
+          "name": "GraviTrax-Kugelbahn – Spinner (blau)",
+          "area": "Future World",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/future-world"
+        },
+        {
+          "id": "spieleland-gravitrax-kugelbahn-looper-rot",
+          "name": "GraviTrax-Kugelbahn – Looper (rot)",
+          "area": "Future World",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 130,
+            "minAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/future-world"
+        },
+        {
+          "id": "spieleland-4d-action-kino-gravitrax",
+          "name": "4D-Action-Kino – GraviTrax",
+          "area": "Future World",
+          "type": "simulator",
+          "rules": {
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/future-world"
+        },
+        {
+          "id": "spieleland-aussichtsturm",
+          "name": "Aussichtsturm",
+          "area": "Future World",
+          "type": "tower",
+          "rules": {},
+          "noRulesConfirmed": true,
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/future-world"
+        },
+        {
+          "id": "spieleland-moon-racer",
+          "name": "Moon-Racer",
+          "area": "Future World",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 5
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/future-world"
+        },
+        {
+          "id": "spieleland-kaeptn-blaubaers-abenteuerfahrt",
+          "name": "Käpt'n Blaubärs Abenteuerfahrt",
+          "area": "Käpt'n Blaubärs Wunderland",
+          "type": "scenic",
+          "rules": {
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/kaeptn-blaubaers-wunderland"
+        },
+        {
+          "id": "spieleland-kaeptn-blaubaers-gummikutter",
+          "name": "Käpt'n Blaubärs Gummikutter",
+          "area": "Käpt'n Blaubärs Wunderland",
+          "type": "selfDrive",
+          "rules": {
+            "minAge": 2,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/kaeptn-blaubaers-wunderland"
+        },
+        {
+          "id": "spieleland-kaeptn-blaubaers-spassboote",
+          "name": "Käpt'n Blaubärs Spaßboote",
+          "area": "Käpt'n Blaubärs Wunderland",
+          "type": "selfDrive",
+          "rules": {
+            "minAge": 2,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/kaeptn-blaubaers-wunderland"
+        },
+        {
+          "id": "spieleland-beweg-dich-schlau-mit-felix-neureuther",
+          "name": "Beweg dich schlau! mit Felix Neureuther",
+          "area": "Käpt'n Blaubärs Wunderland",
+          "type": "play",
+          "rules": {
+            "companionBelowAge": 3
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/kaeptn-blaubaers-wunderland"
+        },
+        {
+          "id": "spieleland-lotti-karotti-hasen-hopser",
+          "name": "Lotti Karotti Hasen-Hopser",
+          "area": "FUNtastische Erlebnisinseln",
+          "type": "tower",
+          "rules": {
+            "minAge": 4,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/funtastische-erlebnisinseln"
+        },
+        {
+          "id": "spieleland-kakerlakak-riesen-schaukel",
+          "name": "Kakerlakak-Riesen-Schaukel",
+          "area": "FUNtastische Erlebnisinseln",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 4,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/funtastische-erlebnisinseln"
+        },
+        {
+          "id": "spieleland-bosch-car-service-raederwechsel",
+          "name": "Bosch Car Service Räderwechsel",
+          "area": "Mitmachland",
+          "type": "play",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/mitmachland"
+        },
+        {
+          "id": "spieleland-woom-bike-area",
+          "name": "woom bike area",
+          "area": "Mitmachland",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 85,
+            "maxHeightCm": 120,
+            "minAge": 2
+          },
+          "confidence": "unsicher",
+          "source": "https://spieleland.de/attraktionen/mitmachland/woom-bike-area"
+        },
+        {
+          "id": "spieleland-max-maeuseschreck",
+          "name": "Max Mäuseschreck",
+          "area": "Mitmachland",
+          "type": "play",
+          "rules": {
+            "minAge": 3,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/mitmachland"
+        },
+        {
+          "id": "spieleland-kinderkletterwand",
+          "name": "Kinderkletterwand",
+          "area": "Mitmachland",
+          "type": "play",
+          "rules": {
+            "minAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/mitmachland"
+        },
+        {
+          "id": "spieleland-kinder-verkehrsschule",
+          "name": "Kinder-Verkehrsschule",
+          "area": "Mitmachland",
+          "type": "selfDrive",
+          "rules": {
+            "minAge": 6,
+            "maxAge": 12
+          },
+          "confidence": "unsicher",
+          "source": "https://spieleland.de/attraktionen/mitmachland/kinder-verkehrsschule-der-adac-stiftung"
+        },
+        {
+          "id": "spieleland-hummelflug",
+          "name": "Hummelflug",
+          "area": "Mitmachland",
+          "type": "spinner",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://spieleland.de/attraktionen/mitmachland"
+        }
+      ],
+      "initials": "RS",
+      "color": "yellow",
+      "location": "Meckenbeuren",
+      "street": "Am Hangenwald 1",
+      "postalCode": "88074",
+      "country": "DE",
+      "latitude": 47.7121,
+      "longitude": 9.5958
+    },
+    {
+      "id": "geiselwind",
+      "name": "Freizeit-Land Geiselwind",
+      "rides": [
+        {
+          "id": "geiselwind-merlin-and-the-magic-circle",
+          "name": "Merlin and the Magic Circle",
+          "area": "Forbidden Kingdoms",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 130,
+            "maxHeightCm": 195,
+            "minAge": 8,
+            "companionBelowHeightCm": 140,
+            "companionBelowAge": 12
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/merlin-and-the-magic-circle/"
+        },
+        {
+          "id": "geiselwind-mjoelnir-saga",
+          "name": "Mjölnir Saga",
+          "area": "Forbidden Kingdoms",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 140,
+            "maxHeightCm": 195,
+            "minAge": 8
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/mjolnir-saga/"
+        },
+        {
+          "id": "geiselwind-cobra-coaster",
+          "name": "Cobra Coaster",
+          "area": "Forbidden Kingdoms",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 130,
+            "maxHeightCm": 195,
+            "minAge": 8,
+            "companionBelowAge": 12
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/cobra-coaster/"
+        },
+        {
+          "id": "geiselwind-yggdrasil",
+          "name": "Yggdrasil",
+          "area": "Forbidden Kingdoms",
+          "type": "darkRide",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 1,
+            "companionBelowAge": 5
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/yggdrasil/"
+        },
+        {
+          "id": "geiselwind-ramses",
+          "name": "Ramses",
+          "area": "Forbidden Kingdoms",
+          "type": "play",
+          "rules": {
+            "minAge": 8
+          },
+          "tags": [
+            "dunkel"
+          ],
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/ramses/"
+        },
+        {
+          "id": "geiselwind-taka-waka",
+          "name": "Taka Waka",
+          "area": "Safari Adventure",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowHeightCm": 140,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/taka-waka/"
+        },
+        {
+          "id": "geiselwind-jungle-drop",
+          "name": "Jungle Drop",
+          "area": "Safari Adventure",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 105,
+            "minAge": 4,
+            "companionBelowAge": 6
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/jungle-drop/"
+        },
+        {
+          "id": "geiselwind-dactari-adventure",
+          "name": "Dactari Adventure",
+          "area": "Safari Adventure",
+          "type": "scenic",
+          "rules": {
+            "companionBelowAge": 4
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/dactari-adventure/"
+        },
+        {
+          "id": "geiselwind-fluch-des-kraken",
+          "name": "Fluch des Kraken",
+          "area": "Land der Piraten",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 130,
+            "maxHeightCm": 190,
+            "minAge": 10
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/fluch-des-kraken/"
+        },
+        {
+          "id": "geiselwind-piratenspinner",
+          "name": "Piratenspinner",
+          "area": "Land der Piraten",
+          "type": "coaster",
+          "rules": {
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/piratenspinner/"
+        },
+        {
+          "id": "geiselwind-bounty",
+          "name": "Bounty",
+          "area": "Land der Piraten",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 7,
+            "companionBelowHeightCm": 140
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/bounty/"
+        },
+        {
+          "id": "geiselwind-goldhuepfer",
+          "name": "Goldhüpfer",
+          "area": "Land der Piraten",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 130,
+            "minAge": 10
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/goldhuepfer/"
+        },
+        {
+          "id": "geiselwind-piratensumpf",
+          "name": "Piratensumpf",
+          "area": "Land der Piraten",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 105,
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/piratensumpf/"
+        },
+        {
+          "id": "geiselwind-jacks-riesenrutsche",
+          "name": "Jacks Riesenrutsche",
+          "area": "Land der Piraten",
+          "type": "play",
+          "rules": {
+            "minAge": 2,
+            "companionBelowAge": 5
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/jacks-riesenrutsche/"
+        },
+        {
+          "id": "geiselwind-jacks-versteck",
+          "name": "Jacks Versteck",
+          "area": "Land der Piraten",
+          "type": "play",
+          "rules": {
+            "companionBelowAge": 5
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/jacks-versteck/"
+        },
+        {
+          "id": "geiselwind-kroko-rodeo",
+          "name": "Kroko Rodeo",
+          "area": "Land der Piraten",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 100,
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/kroko-rodeo/"
+        },
+        {
+          "id": "geiselwind-jacks-ballonfahrt",
+          "name": "Jacks Ballonfahrt",
+          "area": "Land der Piraten",
+          "type": "spinner",
+          "rules": {
+            "maxHeightCm": 130,
+            "minAge": 2
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/jacks-ballonfahrt/"
+        },
+        {
+          "id": "geiselwind-jacks-fluggeraet",
+          "name": "Jacks Fluggerät",
+          "area": "Land der Piraten",
+          "type": "spinner",
+          "rules": {
+            "maxHeightCm": 130,
+            "minAge": 2
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/jacks-fluggeraet/"
+        },
+        {
+          "id": "geiselwind-flugmaschine",
+          "name": "Flugmaschine",
+          "area": "Land der Piraten",
+          "type": "spinner",
+          "rules": {
+            "minAge": 8,
+            "companionBelowAge": 10
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/flugmaschine/"
+        },
+        {
+          "id": "geiselwind-piratenschleuder",
+          "name": "Piratenschleuder",
+          "area": "Land der Piraten",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 110,
+            "companionBelowHeightCm": 130
+          },
+          "tags": [
+            "drehtStark"
+          ],
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/piratenschleuder/"
+        },
+        {
+          "id": "geiselwind-piratenfluss",
+          "name": "Piratenfluss",
+          "area": "Land der Piraten",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 105,
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "nass"
+          ],
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/piratenfluss/"
+        },
+        {
+          "id": "geiselwind-wilde-hilde",
+          "name": "Wilde Hilde",
+          "area": "Tukis verrückte Farm",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowHeightCm": 130
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wildehilde/"
+        },
+        {
+          "id": "geiselwind-fruchtdinos-wirbelspass",
+          "name": "Fruchtdinos Wirbelspaß",
+          "area": "Tukis verrückte Farm",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 90,
+            "maxHeightCm": 150
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wirbelspass/"
+        },
+        {
+          "id": "geiselwind-tukis-dinofarm",
+          "name": "Tukis Dinofarm",
+          "area": "Tukis verrückte Farm",
+          "type": "play",
+          "rules": {
+            "maxAge": 14
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/dinofarm/"
+        },
+        {
+          "id": "geiselwind-ponyhof",
+          "name": "Ponyhof",
+          "area": "Tukis verrückte Farm",
+          "type": "scenic",
+          "rules": {
+            "minAge": 2,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 7
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/ponyhof/"
+        },
+        {
+          "id": "geiselwind-tierischer-scooter",
+          "name": "Tierischer Scooter",
+          "area": "Tukis verrückte Farm",
+          "type": "selfDrive",
+          "rules": {
+            "minHeightCm": 105,
+            "minAge": 3,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/tierischer-scooter/"
+        },
+        {
+          "id": "geiselwind-haeschen-huepf",
+          "name": "Häschen hüpf",
+          "area": "Tukis verrückte Farm",
+          "type": "spinner",
+          "rules": {
+            "minAge": 2,
+            "companionBelowHeightCm": 120,
+            "companionBelowAge": 7
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/haeschen-huepf/"
+        },
+        {
+          "id": "geiselwind-doggy-dog",
+          "name": "Doggy Dog",
+          "area": "Tukis verrückte Farm",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 105,
+            "minAge": 3,
+            "companionBelowAge": 6
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/doggy-dog/"
+        },
+        {
+          "id": "geiselwind-drachenhoehle",
+          "name": "Drachenhöhle",
+          "area": "Drachenbucht",
+          "type": "coaster",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowAge": 12
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/drachenhoehle/"
+        },
+        {
+          "id": "geiselwind-meister-lings-magischer-garten",
+          "name": "Meister Lings magischer Garten",
+          "area": "Drachenbucht",
+          "type": "play",
+          "rules": {
+            "companionBelowAge": 7
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/magischer-garten/"
+        },
+        {
+          "id": "geiselwind-auge-des-drachen",
+          "name": "Auge des Drachen",
+          "area": "Drachenbucht",
+          "type": "spinner",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 6,
+            "companionBelowAge": 12
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/auge-des-drachen/"
+        },
+        {
+          "id": "geiselwind-ravenmoor-academy",
+          "name": "Ravenmoor Academy",
+          "area": "Raven Woods",
+          "type": "darkRide",
+          "rules": {
+            "minHeightCm": 90,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/ravenmoor-academy/"
+        },
+        {
+          "id": "geiselwind-horror-lazarett",
+          "name": "Horror Lazarett",
+          "area": "Raven Woods",
+          "type": "play",
+          "rules": {
+            "minHeightCm": 120,
+            "minAge": 12
+          },
+          "tags": [
+            "dunkel",
+            "ueberdacht"
+          ],
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/horror-lazarett/"
+        },
+        {
+          "id": "geiselwind-quadroscope-4d",
+          "name": "Quadroscope 4D",
+          "area": "Weitere Attraktionen",
+          "type": "simulator",
+          "rules": {
+            "minHeightCm": 110,
+            "companionBelowAge": 8
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wp-content/uploads/2024/11/Groessenbestimmungen_2025.pdf"
+        },
+        {
+          "id": "geiselwind-uhrwerk",
+          "name": "Uhrwerk",
+          "area": "Weitere Attraktionen",
+          "type": "spinner",
+          "rules": {
+            "minAge": 4,
+            "companionBelowAge": 6
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wp-content/uploads/2024/11/Groessenbestimmungen_2025.pdf"
+        },
+        {
+          "id": "geiselwind-wilde-flossfahrt",
+          "name": "Wilde Floßfahrt",
+          "area": "Weitere Attraktionen",
+          "type": "water",
+          "rules": {
+            "companionBelowAge": 8
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wp-content/uploads/2024/11/Groessenbestimmungen_2025.pdf"
+        },
+        {
+          "id": "geiselwind-kraehennest",
+          "name": "Krähennest",
+          "area": "Weitere Attraktionen",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 4,
+            "companionBelowAge": 8
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wp-content/uploads/2024/11/Groessenbestimmungen_2025.pdf"
+        },
+        {
+          "id": "geiselwind-wild-amazonas",
+          "name": "Wild Amazonas",
+          "area": "Weitere Attraktionen",
+          "type": "water",
+          "rules": {
+            "minHeightCm": 90,
+            "minAge": 4,
+            "companionBelowAge": 11
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wp-content/uploads/2024/11/Groessenbestimmungen_2025.pdf"
+        },
+        {
+          "id": "geiselwind-silverpony-express",
+          "name": "Silverpony Express",
+          "area": "Weitere Attraktionen",
+          "type": "coaster",
+          "rules": {
+            "minAge": 4,
+            "companionBelowAge": 10
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wp-content/uploads/2024/11/Groessenbestimmungen_2025.pdf"
+        },
+        {
+          "id": "geiselwind-flubstreet",
+          "name": "Flubstreet",
+          "area": "Weitere Attraktionen",
+          "type": "play",
+          "rules": {
+            "minAge": 4
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wp-content/uploads/2024/11/Groessenbestimmungen_2025.pdf"
+        },
+        {
+          "id": "geiselwind-volcano",
+          "name": "Volcano",
+          "area": "Weitere Attraktionen",
+          "type": "tower",
+          "rules": {
+            "minHeightCm": 140,
+            "maxHeightCm": 195,
+            "minAge": 8,
+            "companionBelowAge": 12
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wp-content/uploads/2024/11/Groessenbestimmungen_2025.pdf"
+        },
+        {
+          "id": "geiselwind-voyage-1893",
+          "name": "Voyage 1893",
+          "area": "Weitere Attraktionen",
+          "type": "scenic",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 8
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wp-content/uploads/2024/11/Groessenbestimmungen_2025.pdf"
+        },
+        {
+          "id": "geiselwind-nostalgie-karussell",
+          "name": "Nostalgie Karussell",
+          "area": "Weitere Attraktionen",
+          "type": "spinner",
+          "rules": {
+            "companionBelowAge": 6
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wp-content/uploads/2024/11/Groessenbestimmungen_2025.pdf"
+        },
+        {
+          "id": "geiselwind-isola-magica",
+          "name": "Isola Magica",
+          "area": "Weitere Attraktionen",
+          "type": "play",
+          "rules": {
+            "minAge": 1,
+            "companionBelowAge": 4
+          },
+          "tags": [
+            "ueberdacht"
+          ],
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/wp-content/uploads/2024/11/Groessenbestimmungen_2025.pdf"
+        },
+        {
+          "id": "geiselwind-yullbe-go-phantom-der-oper",
+          "name": "YULLBE GO – Phantom der Oper",
+          "area": "Weitere Attraktionen",
+          "type": "simulator",
+          "rules": {
+            "minAge": 12
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/yullbe-go/"
+        },
+        {
+          "id": "geiselwind-yullbe-go-walking-in-wunderland",
+          "name": "YULLBE GO – Walking in Wunderland",
+          "area": "Weitere Attraktionen",
+          "type": "simulator",
+          "rules": {
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "confidence": "unsicher",
+          "source": "https://freizeit-land.de/yullbe-go/"
+        },
+        {
+          "id": "geiselwind-yullbe-go-alpha-mods",
+          "name": "YULLBE GO – Alpha Mods",
+          "area": "Weitere Attraktionen",
+          "type": "simulator",
+          "rules": {
+            "minAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/yullbe-go/"
+        },
+        {
+          "id": "geiselwind-yullbe-go-moon-to-mars",
+          "name": "YULLBE GO – Moon to Mars",
+          "area": "Weitere Attraktionen",
+          "type": "simulator",
+          "rules": {
+            "minAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/yullbe-go/"
+        },
+        {
+          "id": "geiselwind-yullbe-go-artiality",
+          "name": "YULLBE GO – ARTiality",
+          "area": "Weitere Attraktionen",
+          "type": "simulator",
+          "rules": {
+            "minAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/yullbe-go/"
+        },
+        {
+          "id": "geiselwind-yullbe-go-europa-park-ed-edda",
+          "name": "YULLBE GO – Europa Park Ed & Edda",
+          "area": "Weitere Attraktionen",
+          "type": "simulator",
+          "rules": {
+            "minAge": 6,
+            "companionBelowAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/yullbe-go/"
+        },
+        {
+          "id": "geiselwind-yullbe-go-space-agent-alpha",
+          "name": "YULLBE GO – Space Agent Alpha",
+          "area": "Weitere Attraktionen",
+          "type": "simulator",
+          "rules": {
+            "minAge": 8
+          },
+          "confidence": "sicher",
+          "source": "https://freizeit-land.de/yullbe-go/"
+        }
+      ],
+      "initials": "FL",
+      "color": "pink",
+      "location": "Geiselwind",
+      "street": "Wiesentheider Straße 25",
+      "postalCode": "96160",
+      "country": "DE",
+      "latitude": 49.7812,
+      "longitude": 10.4576
     }
   ]
 }
